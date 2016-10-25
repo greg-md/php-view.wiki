@@ -24,25 +24,25 @@ $response->send();
 
 Below is a list of supported methods of the Viewer.
 
-* [__construct](#__construct)
-* [render](#render)
-* [renderIfExists](#renderifexists)
-* [getRenderer](#getrenderer)
-* [getRendererIfExists](#getrendererifexists)
-* [assign](#assign)
-* [setPaths](#setpaths)
-* [addPaths](#addpaths)
-* [addPath](#addpath)
-* [getPaths](#getpaths)
-* [addExtension](#addextension)
-* [getExtensions](#getextensions)
-* [getCompiler](#getcompiler)
-* [getCompilers](#getcompilers)
-* [getCompilersExtensions](#getcompilersextensions)
-* [getFile](#getfile)
-* [clearCompiledFiles](#clearcompiledfiles)
-* [directive](#directive)
-* [format](#format)
+* [__construct](#__construct) - Constructor of the Viewer.
+* [render](#render) - Render a template by name.
+* [renderIfExists](#renderifexists) - Render a template by name if template exists.
+* [getRenderer](#getrenderer) - Get an instance of `\Greg\View\ViewRenderer` by template name.
+* [getRendererIfExists](#getrendererifexists) - Get an instance of `\Greg\View\ViewRenderer` by template name if template exists.
+* [assign](#assign) - Assign parameters to all templates.
+* [setPaths](#setpaths) - Replace templates directories.
+* [addPaths](#addpaths) - Add new templates directories.
+* [addPath](#addpath) - Add new template directory.
+* [getPaths](#getpaths) - Get templates directories.
+* [addExtension](#addextension) - Add new extension.
+* [getExtensions](#getextensions) - Get all known extensions.
+* [getCompiler](#getcompiler) - Get compiler by extension.
+* [getCompilers](#getcompilers) - Get all registered compilers.
+* [getCompilersExtensions](#getcompilersextensions) - Get all extensions which has compilers.
+* [getFile](#getfile) - Get file path by template name.
+* [clearCompiledFiles](#clearcompiledfiles) - Clear all compiled files.
+* [directive](#directive) - Register a new directive.
+* [format](#format) - Execute a directive.
 
 ## __construct 
 
@@ -253,7 +253,7 @@ getCompilers(): \Greg\View\CompilerInterface[]
 
 ## getCompilersExtensions
 
-Get all extensions which have compilers.
+Get all extensions which has compilers.
 
 ```php
 getCompilersExtensions(): string[]
