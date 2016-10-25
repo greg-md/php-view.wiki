@@ -57,3 +57,24 @@ Below is a list of supported methods of the [ViewRenderer]():
 * [getStacks](#getstacks) - Get registered stacks.
 * [hasStack](#hasstack) - Check if stack exists;
 
+## __construct 
+
+This is the constructor of the ViewRenderer.
+
+```php
+__construct(Viewer $viewer, $file, array $params = [])
+```
+
+`$viewer` - [Viewer](/greg-md/php-view/wiki/Viewer);  
+`$file` - Template file;  
+`$params` - Template params.
+
+_Example:_
+
+```php
+$viewer = new \Greg\View\Viewer('./views');
+
+$renderer = new \Greg\View\ViewRenderer($viewer, __DIR__ . '/home.php', [
+    'author' => 'Greg',
+]);
+```
