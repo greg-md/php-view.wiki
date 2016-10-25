@@ -22,26 +22,26 @@ $response->send();
 
 Below is a list of supported methods of the [Viewer]():
 
-* [__construct](#__construct) - Constructor of the [Viewer]().
-* [render](#render) - Render template and return an [Response]().
-* [renderIfExists](#renderifexists) - Render template if exists and return an [Response]().
-* [renderContent](#rendercontent) - Render template and return its content.
-* [renderContentIfExists](#rendercontentifexists) - Render template if exists and return its content.
-* [getRenderer](#getrenderer) - Get [ViewRenderer]() of the template.
-* [getRendererIfExists](#getrendererifexists) - Get [ViewRenderer]() of the template if exists.
-* [assign](#assign) - Assign parameters to all templates.
-* [setPaths](#setpaths) - Replace templates directories.
-* [addPaths](#addpaths) - Add new templates directories.
-* [addPath](#addpath) - Add new template directory.
-* [getPaths](#getpaths) - Get templates directories.
-* [addExtension](#addextension) - Add new extension.
-* [getExtensions](#getextensions) - Get all known extensions.
-* [getCompiler](#getcompiler) - Get compiler by extension.
-* [getCompilers](#getcompilers) - Get all registered compilers.
-* [getCompilersExtensions](#getcompilersextensions) - Get all extensions which has compilers.
-* [getFile](#getfile) - Get file path by template name.
-* [clearCompiledFiles](#clearcompiledfiles) - Clear all compiled files.
-* [directive](#directive) - Register a new directive.
+* [__construct](#__construct) - Constructor of the [Viewer]();
+* [render](#render) - Render template and return an [Response]();
+* [renderIfExists](#renderifexists) - Render template if exists and return an [Response]();
+* [renderContent](#rendercontent) - Render template and return its content;
+* [renderContentIfExists](#rendercontentifexists) - Render template if exists and return its content;
+* [getRenderer](#getrenderer) - Get [ViewRenderer]() of the template;
+* [getRendererIfExists](#getrendererifexists) - Get [ViewRenderer]() of the template if exists;
+* [assign](#assign) - Assign parameters to all templates;
+* [setPaths](#setpaths) - Replace templates directories;
+* [addPaths](#addpaths) - Add new templates directories;
+* [addPath](#addpath) - Add new template directory;
+* [getPaths](#getpaths) - Get templates directories;
+* [addExtension](#addextension) - Add new extension;
+* [getExtensions](#getextensions) - Get all known extensions;
+* [getCompiler](#getcompiler) - Get compiler by extension;
+* [getCompilers](#getcompilers) - Get all registered compilers;
+* [getCompilersExtensions](#getcompilersextensions) - Get all extensions which has compilers;
+* [getFile](#getfile) - Get file path by template name;
+* [clearCompiledFiles](#clearcompiledfiles) - Clear all compiled files;
+* [directive](#directive) - Register a new directive;
 * [format](#format) - Execute a directive.
 
 ## __construct 
