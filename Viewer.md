@@ -302,7 +302,7 @@ $viewer->directive('alert', function($message) {
 Check if directive exists.
 
 ```php
-hasDirective($name): boolean
+hasDirective(string $name): boolean
 ```
 
 ## format
