@@ -62,7 +62,7 @@ Below is a list of supported methods of the [ViewRenderer]():
 This is the constructor of the [ViewRenderer]();
 
 ```php
-__construct(Viewer $viewer, $file, array $params = [])
+__construct(Viewer $viewer, string $file, array $params = [])
 ```
 
 `$viewer` - [Viewer](/greg-md/php-view/wiki/Viewer);  
@@ -84,7 +84,7 @@ $renderer = new \Greg\View\ViewRenderer($viewer, __DIR__ . '/home.php', [
 Render template with existing params.
 
 ```php
-render($name, array $params = []): string
+render(string $name, array $params = []): string
 ```
 
 `$name` - Template name, relative to registered paths;  
@@ -102,16 +102,12 @@ echo $renderer->render('header', [
 
 Render template with existing params if template exists. See [`render`](#render) method.
 
-```php
-
-```
-
 ## partial
 
 Render template.
 
 ```php
-
+partial(string $name, array $params = []): string
 ```
 
 ## partialIfExists
