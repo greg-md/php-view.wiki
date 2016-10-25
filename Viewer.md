@@ -27,6 +27,7 @@ Below is a list of supported methods of the [Viewer]():
 * [renderIfExists](#renderifexists) - Render template if exists and returns an [Response](#);
 * [renderContent](#rendercontent) - Render template and return its content;
 * [renderContentIfExists](#rendercontentifexists) - Render template if exists and return its content;
+* [getCompiledFile](#getcompiledfile) - Get compiled file by template name;
 * [assign](#assign) - Assign parameters to all templates;
 * [getParams](#getparams) - Get all assigned params;
 * [setPaths](#setpaths) - Replace templates directories;
@@ -38,7 +39,6 @@ Below is a list of supported methods of the [Viewer]():
 * [getCompiler](#getcompiler) - Get compiler by extension;
 * [getCompilers](#getcompilers) - Get all registered compilers;
 * [getCompilersExtensions](#getcompilersextensions) - Get all extensions which has compilers;
-* [getFile](#getfile) - Get file path by template name;
 * [clearCompiledFiles](#clearcompiledfiles) - Clear all compiled files;
 * [directive](#directive) - Register a new directive;
 * [format](#format) - Execute a directive;
@@ -261,12 +261,12 @@ Get all extensions which has compilers.
 getCompilersExtensions(): string[]
 ```
 
-## getFile
+## getCompiledFile
 
-Get file path by template name.
+Get compiled file by template name.
 
 ```php
-getFile(string $name): string
+getCompiledFile(string $name): string
 ```
 
 `$name` - Template name.
