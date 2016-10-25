@@ -1,6 +1,6 @@
 # Viewer Documentation
 
-`\Greg\View\Viewer` is the main class which initialize a new view manager.
+`\Greg\View\Viewer` is the main class which initializes a new view manager.
 
 ```php
 \Greg\View\Viewer implements \ArrayAccess
@@ -65,7 +65,7 @@ $response->send();
 
 ## renderIfExists
 
-Render a template by name if template exists. See `render` method.
+Render a template by name if template exists. See [`render`](#render) method.
 
 ## getRenderer
 
@@ -94,7 +94,7 @@ echo $renderer->load();
 
 ## getRendererIfExists
 
-Get an instance of `\Greg\View\ViewRenderer` by template name if template exists. See `getRenderer` method.
+Get an instance of `\Greg\View\ViewRenderer` by template name if template exists. See [`getRenderer`](#getRenderer) method.
 
 ## assign
 
@@ -142,7 +142,7 @@ $viewer->setPaths([
 
 ## addPaths
 
-Add new templates directories. See `setPaths` method.
+Add new templates directories. See [`setPaths`][#setPaths] method.
 
 ```php
 addPaths(array $paths): $this
