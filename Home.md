@@ -2,4 +2,4 @@
 
 ## Table of contents
 
-* [Viewer](#viewer)
+* [Viewer](Viewer)
