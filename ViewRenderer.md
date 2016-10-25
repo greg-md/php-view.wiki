@@ -25,3 +25,14 @@ Below is a list of supported methods of the [ViewRenderer]():
 * [partialIfExists](#partialifexists) - Render template with new params if exists and returns its content;
 * [each](#each) - Render template for each element in the array and returns joined contents;
 * [eachIfExists](#eachifexists) - Render template for each element in the array if exists and returns joined contents;
+* [extend](#extend) - Extend template;
+* [content](#content) - Display registered content;
+* [section](#section) - Start or register a new section;
+* [parent](#parent) - Display parent section;
+* [endSection](#parent) - Finish and register current section content;
+* [show](#show) - Finish and display current section content;
+* [yieldSection](#yieldsection) - Display section content;
+* [push](#push) - Start or add content in a stack;
+* [endPush](#endpush) - Finish and add content in a stack;
+* [stack](#stack) - Display stack contents;
+* [format](#format) - Execute a directive from the [Viewer](/greg-md/php-view/wiki/Viewer).
