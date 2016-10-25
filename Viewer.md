@@ -204,8 +204,8 @@ addExtension(string $extension, \Greg\View\CompilerInterface|callable $compiler 
 ```php
 $viewer->addExtension('.template');
 
-$viewer->addExtension('.blade.php', function (Viewer $viewer) {
-    return new ViewBladeCompiler($viewer, './storage');
+$viewer->addExtension('.blade.php', function (\Greg\View\Viewer $viewer) {
+    return new \Greg\View\ViewBladeCompiler($viewer, './storage');
 });
 ```
 
