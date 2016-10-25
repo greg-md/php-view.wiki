@@ -31,15 +31,15 @@ Below is a list of supported methods of the [ViewRenderer]():
 * [each](#each) - Render template for each element in array;
 * [eachIfExists](#eachifexists) - Render template for each element in array if template exists;
 * [extend](#extend) - Extend template;
-* [content](#content) - Display registered content;
+* [content](#content) - Get registered content;
 * [section](#section) - Start or register a new section;
-* [parent](#parent) - Display parent section;
+* [parent](#parent) - Get parent section;
 * [endSection](#parent) - Finish and register current section content;
-* [show](#show) - Finish and display current section content;
-* [displaySection](#displaysection) - Display section content;
+* [show](#show) - Finish and return current section content;
+* [getSection](#getsection) - Get section content;
 * [push](#push) - Start or add content in a stack;
 * [endPush](#endpush) - Finish and add content in a stack;
-* [stack](#stack) - Display stack contents;
+* [stack](#stack) - Get stack contents;
 * [format](#format) - Execute a directive registered in the [Viewer](/greg-md/php-view/wiki/Viewer);
 * [setViewer](#setciewer) - Set [Viewer](/greg-md/php-view/wiki/Viewer);
 * [getViewer](#getviewer) - Get [Viewer](/greg-md/php-view/wiki/Viewer);
@@ -147,10 +147,10 @@ extend(string $name): $this
 
 ## content
 
-Display registered content.
+Get registered content.
 
 ```php
-content(): $this
+content(): string
 ```
 
 ## section
@@ -166,7 +166,7 @@ section(string $name, string $content = null): $this
 
 ## parent
 
-Display parent section.
+Get parent section.
 
 ```php
 parent(): $this
@@ -182,18 +182,18 @@ endSection(): $this
 
 ## show
 
-Finish and display current section content.
+Finish and return current section content.
 
 ```php
-show(): $this
+show(): string
 ```
 
-## displaySection
+## getSection
 
-Display section content.
+Get section content.
 
 ```php
-displaySection(string $name, string $else = null): $this
+getSection(string $name, string $else = null): string
 ```
 
 `$name` - Section name;  
@@ -220,10 +220,10 @@ endPush(): $this
 
 ## stack
 
-Display stack contents.
+Get stack contents.
 
 ```php
-stack(string $name, string $else = null): $this
+stack(string $name, string $else = null): string
 ```
 
 `$name` - Stack name;  
