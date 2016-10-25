@@ -24,6 +24,26 @@ $response->send();
 
 Below is a list of supported methods of the Viewer.
 
+* [__construct](#__construct)
+* [render](#render)
+* [renderIfExists](#renderifexists)
+* [getRenderer](#getrenderer)
+* [getRendererIfExists](#getrendererifexists)
+* [assign](#assign)
+* [setPaths](#setpaths)
+* [addPaths](#addpaths)
+* [addPath](#addpath)
+* [getPaths](#getpaths)
+* [addExtension](#addextension)
+* [getExtensions](#getextensions)
+* [getCompiler](#getcompiler)
+* [getCompilers](#getcompilers)
+* [getCompilersExtensions](#getcompilersextensions)
+* [getFile](#getfile)
+* [clearCompiledFiles](#clearcompiledfiles)
+* [directive](#directive)
+* [format](#format)
+
 ## __construct 
 
 This is the constructor of the Viewer.
