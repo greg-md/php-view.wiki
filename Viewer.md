@@ -1,91 +1,101 @@
+# Viewer Documentation
 
-# ViewRenderer Documentation
+[`\Greg\View\Viewer`]() is the main class which initializes a new view manager.
 
-[`\Greg\View\ViewRenderer`]() works directly with templates, via `$this` property.
+Implements: [`\ArrayAccess`](http://php.net/manual/en/class.arrayaccess.php).
+
+Using traits: [`\Greg\Support\Accessor\ArrayAccessTrait`](#).
 
 _Example:_
 
 ```php
 $viewer = new \Greg\View\Viewer('./views');
 
-$renderer = new \Greg\View\ViewRenderer($viewer, __DIR__ . '/home.php', [
+$response = $viewer->render('home', [
     'author' => 'Greg',
 ]);
 
-$renderer->section('header', 'I am a header!');
-
-$renderer->setContent('I am a content!');
-
-$content = (new ViewRendererLoader($renderer))->_l_o_a_d_();
+$response->send();
 ```
 
 # Methods:
 
-Below is a list of supported methods of the [ViewRenderer]():
+Below is a list of supported methods of the [Viewer]():
 
-* [__construct](#__construct) - Constructor of the [ViewRenderer]();
-* [render](#render) - Render template with existing parameters;
-* [renderIfExists](#renderifexists) - Render template with existing parameters if template exists;
-* [partial](#partial) - Render template;
-* [partialIfExists](#partialifexists) - Render template if exists;
-* [each](#each) - Render template for each element in array;
-* [eachIfExists](#eachifexists) - Render template for each element in array if template exists;
-* [extend](#extend) - Extend template;
-* [content](#content) - Display registered content;
-* [section](#section) - Start or register a new section;
-* [parent](#parent) - Display parent section;
-* [endSection](#parent) - Finish and register current section content;
-* [show](#show) - Finish and display current section content;
-* [displaySection](#displaysection) - Display section content;
-* [push](#push) - Start or add content in a stack;
-* [endPush](#endpush) - Finish and add content in a stack;
-* [stack](#stack) - Display stack contents;
-* [format](#format) - Execute a directive registered in the [Viewer](/greg-md/php-view/wiki/Viewer);
-* [setViewer](#setciewer) - Set [Viewer](/greg-md/php-view/wiki/Viewer);
-* [getViewer](#getviewer) - Get [Viewer](/greg-md/php-view/wiki/Viewer);
-* [setParams](#setparams) - Set registered parameters;
-* [getParams](#getparams) - Get registered parameters;
-* [setFile](#setfile) - Set registered file;
-* [getFile](#getfile) - Get registered file;
-* [setExtended](#setextended) - Set extended template;
-* [getExtended](#getextended) - Get extended template;
-* [setContent](#setcontent) - Set registered content;
-* [getContent](#getcontent) - Get registered content;
-* [setSections](#setsections) - Set registered sections;
-* [getSections](#getsections) - Get registered sections;
-* [hasSection](#hassection) - Check if section exists;
-* [setStacks](#setstacks) - Set registered stacks;
-* [getStacks](#getstacks) - Get registered stacks;
-* [hasStack](#hasstack) - Check if stack exists.
+* [__construct](#__construct) - Constructor of the [Viewer]();
+* [render](#render) - Render template and returns an [Response](#);
+* [renderIfExists](#renderifexists) - Render template if exists and returns an [Response](#);
+* [renderContent](#rendercontent) - Render template and return its content;
+* [renderContentIfExists](#rendercontentifexists) - Render template if exists and return its content;
+* [getCompiledFile](#getcompiledfile) - Get compiled file by template name;
+* [assign](#assign) - Assign parameters to all templates;
+* [getParams](#getparams) - Get all assigned params;
+* [setPaths](#setpaths) - Replace templates directories;
+* [addPaths](#addpaths) - Add new templates directories;
+* [addPath](#addpath) - Add new template directory;
+* [getPaths](#getpaths) - Get templates directories;
+* [addExtension](#addextension) - Add new extension;
+* [getExtensions](#getextensions) - Get all known extensions;
+* [getCompiler](#getcompiler) - Get compiler by extension;
+* [getCompilers](#getcompilers) - Get all registered compilers;
+* [getCompilersExtensions](#getcompilersextensions) - Get all extensions which has compilers;
+* [clearCompiledFiles](#clearcompiledfiles) - Clear all compiled files;
+* [directive](#directive) - Register a new directive;
+* [hasDirective](#hasdirective) - Check if directive exists;
+* [format](#format) - Execute a directive;
 
 ## __construct 
 
-This is the constructor of the [ViewRenderer]();
+This is the constructor of the Viewer.
 
 ```php
-__construct(Viewer $viewer, string $file, array $params = [])
+__construct(string|array $path, array $params = [])
 ```
 
-`$viewer` - [Viewer](/greg-md/php-view/wiki/Viewer);  
-`$file` - Template file;  
-`$params` - Template parameters.
+`$path` - Templates directory;  
+`$params` - This parameters will be assigned in all templates.
 
 _Example:_
 
 ```php
-$viewer = new \Greg\View\Viewer('./views');
-
-$renderer = new \Greg\View\ViewRenderer($viewer, __DIR__ . '/home.php', [
-    'author' => 'Greg',
+$viewer = new \Greg\View\Viewer('./views', [
+    'repository' => 'greg-md/php-view',
 ]);
 ```
 
 ## render
 
-Render template with existing parameters.
+Render template and returns an [Response](#).
 
 ```php
-render(string $name, array $params = []): string
+render(string $name, array $params = []): \Greg\Support\Http\Response
+```
+
+`$name` - Template name, relative to registered paths;  
+`$params` - Template parameters. Will be available only in this template.
+
+Returns an instance of [`\Greg\Support\Http\Response`](#) object.
+
+_Example:_
+
+```php
+$response = $viewer->render('home', [
+    'author' => 'Greg',
+]);
+
+$response->send();
+```
+
+## renderIfExists
+
+Render template if exists and returns an [Response](#). See [`render`](#render) method.
+
+## renderContent
+
+Render template and return its content.
+
+```php
+renderContent(string $name, array $params = []): string
 ```
 
 `$name` - Template name, relative to registered paths;  
@@ -94,259 +104,220 @@ render(string $name, array $params = []): string
 _Example:_
 
 ```php
-echo $renderer->render('header', [
-    'title' => 'I am a header!',
+echo $viewer->renderContent('home', [
+    'author' => 'Greg',
 ]);
 ```
 
-## renderIfExists
+## renderContentIfExists
 
-Render template with existing parameters if template exists. See [`render`](#render) method.
+Render template if exists and return its content. See [`renderContent`](#rendercontent) method.
 
-## partial
+## getCompiledFile
 
-Render template.
+Get compiled file by template name.
 
 ```php
-partial(string $name, array $params = []): string
+getCompiledFile(string $name): string
 ```
 
-`$name` - Template name, relative to registered paths;  
-`$params` - Template parameters. Will be available only in this template.
+`$name` - Template name.
 
-## partialIfExists
+## assign
 
-Render template if exists. See [`partial`](#partial) method.
-
-## each
-
-Render template for each element in array.
+Assign parameters to all templates.
 
 ```php
-each(string $name, array $values, string $valueKeyName = null, string $emptyName = null, array $params = []): string
+assign(string|array $key, string $value = null): $this
 ```
 
-`$name` - Template name, relative to registered paths;  
-`$values` - Values which will be injected in the loop.  
-`$emptyName` - Template name to be displayed when $values are empty.  
-`$params` - Template parameters. Will be available only in this template.
+`$key` - Parameter key or an array of parameters;  
+`$value` - Parameter value if `$key` is not an array.  
 
-## eachIfExists
-
-Render template for each element in array if template exists. See [`each`](#each) method.
-
-## extend
-
-Extend template.
+_Example:_
 
 ```php
-extend(string $name): $this
-```
+$viewer->assign('author', 'Greg');
 
-## content
-
-Display registered content.
-
-```php
-content(): $this
-```
-
-## section
-
-Start or register a new section.
-
-```php
-section(string $name, string $content = null): $this
-```
-
-## parent
-
-Display parent section.
-
-```php
-parent(): $this
-```
-
-## endSection
-
-Finish and register current section content.
-
-```php
-endSection(): $this
-```
-
-## show
-
-Finish and display current section content.
-
-```php
-show(): $this
-```
-
-## displaySection
-
-Display section content.
-
-```php
-displaySection(string $name, string $else = null): $this
-```
-
-## push
-
-Start or add content in a stack.
-
-```php
-push(string $name, string $content = null): $this
-```
-
-## endPush
-
-Finish and add content in a stack.
-
-```php
-endPush(): $this
-```
-
-## stack
-
-Display stack contents.
-
-```php
-stack(string $name, string $else = null): $this
-```
-
-## format
-
-Execute a directive registered in the [Viewer](/greg-md/php-view/wiki/Viewer).
-
-```php
-format(string $name, mixed ...$args): mixed
-```
-
-## setViewer
-
-Set [Viewer](/greg-md/php-view/wiki/Viewer).
-
-```php
-setViewer(\Greg\View\Viewer $viewer): $this
-```
-
-## getViewer
-
-Get [Viewer](/greg-md/php-view/wiki/Viewer).
-
-```php
-getViewer(): \Greg\View\Viewer
-```
-
-## setParams
-
-Set registered parameters.
-
-```php
-setParams(array $params): $this
+$viewer->assign([
+    'position' => 'Web Developer',
+    'website' => 'http://greg.md/',
+]);
 ```
 
 ## getParams
 
-Get registered parameters.
+Get all assigned params.
 
 ```php
 getParams(): array
 ```
 
-## setFile
+## setPaths
 
-Set registered file.
+Replace templates directories.
 
 ```php
-setFile(string $file): $this
+setPaths(array $paths): $this
 ```
 
-## getFile
+`$paths` - Templates directories.  
 
-Get registered file.
+_Example:_
 
 ```php
-getFile(): string
+$viewer->setPaths([
+    './views',
+]);
 ```
 
-## setExtended
+## addPaths
 
-Set extended template.
+Add new templates directories. See [`setPaths`](#setpaths) method.
 
 ```php
-setExtended(string $name): $this
+addPaths(array $paths): $this
 ```
 
-## getExtended
+## addPath
 
-Get extended template.
+Add new template directory.
 
 ```php
-getExtended(): string
+addPath(string $path): $this
 ```
 
-## setContent
+`$path` - Template directory.  
 
-Set registered content.
+_Example:_
 
 ```php
-setContent(string $content): $this
+$viewer->addPath('./views');
 ```
 
-## getContent
+## getPaths
 
-Get registered content.
+Get templates directories.
 
 ```php
-getContent(): string
+getPaths(): array
 ```
 
-## setSections
+## addExtension
 
-Set registered sections.
+Add new extension.
 
 ```php
-setSections(array $sections): $this
+addExtension(string $extension, \Greg\View\CompilerInterface|callable $compiler = null): $this
 ```
 
-## getSections
+`$extension` - Template extension.  
+`$compiler` - Template compiler. Could be an instance of [`\Greg\View\CompilerInterface`](#) or a `callable` function that returns that instance.
 
-Get registered sections.
+_Example:_
 
 ```php
-getSections(): array
+$viewer->addExtension('.template');
+
+$viewer->addExtension('.blade.php', function (\Greg\View\Viewer $viewer) {
+    return new \Greg\View\ViewBladeCompiler($viewer, './storage');
+});
 ```
 
-## hasSection
+## getExtensions
 
-Check if section exists.
+Get all known extensions.
 
 ```php
-hasSection(string $name): boolean
+getExtensions(): string[]
 ```
 
-## setStacks
+## getCompiler
 
-Set registered stacks.
+Get compiler by extension.
 
 ```php
-setStacks(array $stacks): $this
+getCompiler(string $extension): \Greg\View\CompilerInterface
 ```
 
-## getStacks
+`$extension` - Template extension.
 
-Get registered stacks.
+Returns an interface of [`\Greg\View\CompilerInterface`](#).
+
+_Example:_
 
 ```php
-getStacks(): array
+$compiler = $viewer->getCompiler('.blade.php');
+
+$file = $compiler->getCompiledFile();
 ```
 
-## hasStack
+## getCompilers
 
-Check if stack exists.
+Get all registered compilers.
 
 ```php
-hasStack(string $name): boolean
+getCompilers(): \Greg\View\CompilerInterface[]
+```
+
+Returns an array of [`\Greg\View\CompilerInterface`](#) interfaces.
+
+## getCompilersExtensions
+
+Get all extensions which has compilers.
+
+```php
+getCompilersExtensions(): string[]
+```
+
+## clearCompiledFiles
+
+Clear all compiled files.
+
+```php
+clearCompiledFiles(): $this
+```
+
+## directive
+
+Register a new directive.
+
+```php
+directive(string $name, callable $callable): $this
+```
+
+`$name` - Directive name;  
+`$callable` - Directive executive function.
+
+_Example:_
+
+```php
+$viewer->directive('alert', function($message) {
+    echo '<script>alert("' . $message . '");</script>';
+});
+```
+
+## hasDirective
+
+Check if directive exists.
+
+```php
+hasDirective($name): boolean
+```
+
+## format
+
+Execute a directive.
+
+```php
+format(string $name, mixed ...$args): mixed
+```
+
+`$name` - Directive name;  
+`...$args` - Directive arguments.
+
+_Example:_
+
+```php
+$viewer->format('alert', 'I am an alert message!');
 ```
