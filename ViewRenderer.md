@@ -19,12 +19,12 @@ echo $renderer->load();
 Below is a list of supported methods of the [ViewRenderer]():
 
 * [__construct](#__construct) - Constructor of the [ViewRenderer]();
-* [render](#render) - Render template with existent params and returns its content;
-* [renderIfExists](#renderifexists) - Render template with existent params if exists and returns its content;
-* [partial](#partial) - Render template and returns its content;
-* [partialIfExists](#partialifexists) - Render template if exists and returns its content;
-* [each](#each) - Render template for each element in array and returns joined contents;
-* [eachIfExists](#eachifexists) - Render template if exists, for each element in array and returns contents joined;
+* [render](#render) - Render template with existent params;
+* [renderIfExists](#renderifexists) - Render template if exists, with existent params;
+* [partial](#partial) - Render template;
+* [partialIfExists](#partialifexists) - Render template if exists;
+* [each](#each) - Render template for each element in array;
+* [eachIfExists](#eachifexists) - Render template if exists, for each element in array;
 * [extend](#extend) - Extend template;
 * [content](#content) - Display registered content;
 * [section](#section) - Start or register a new section;
