@@ -102,126 +102,254 @@ echo $renderer->render('header', [
 
 Render template with existing params if template exists. See [`render`](#render) method.
 
+```php
+
+```
+
 ## partial
 
 Render template.
+
+```php
+
+```
 
 ## partialIfExists
 
 Render template if exists. See [`partial`](#partial) method.
 
+```php
+
+```
+
 ## each
 
 Render template for each element in array.
+
+```php
+
+```
 
 ## eachIfExists
 
 Render template for each element in array if template exists.
 
+```php
+
+```
+
 ## extend
 
 Extend template.
+
+```php
+
+```
 
 ## content
 
 Display registered content.
 
+```php
+
+```
+
 ## section
 
 Start or register a new section.
+
+```php
+
+```
 
 ## parent
 
 Display parent section.
 
+```php
+
+```
+
 ## endSection
 
 Finish and register current section content.
+
+```php
+
+```
 
 ## show
 
 Finish and display current section content.
 
+```php
+
+```
+
 ## displaySection
 
 Display section content.
+
+```php
+
+```
 
 ## push
 
 Start or add content in a stack.
 
+```php
+
+```
+
 ## endPush
 
 Finish and add content in a stack.
+
+```php
+
+```
 
 ## stack
 
 Display stack contents.
 
+```php
+
+```
+
 ## format
 
 Execute a directive registered in the [Viewer](/greg-md/php-view/wiki/Viewer).
+
+```php
+
+```
 
 ## setViewer
 
 Set [Viewer](/greg-md/php-view/wiki/Viewer).
 
+```php
+
+```
+
 ## getViewer
 
 Get [Viewer](/greg-md/php-view/wiki/Viewer).
+
+```php
+
+```
 
 ## setParams
 
 Set registered params.
 
+```php
+
+```
+
 ## getParams
 
 Get registered params.
+
+```php
+
+```
 
 ## setFile
 
 Set registered file.
 
+```php
+
+```
+
 ## getFile
 
 Get registered file.
+
+```php
+
+```
 
 ## setExtended
 
 Set extended template.
 
+```php
+
+```
+
 ## getExtended
 
 Get extended template.
+
+```php
+
+```
 
 ## setContent
 
 Set registered content.
 
+```php
+
+```
+
 ## getContent
 
 Get registered content.
+
+```php
+
+```
 
 ## setSections
 
 Set registered sections.
 
+```php
+
+```
+
 ## getSections
 
 Get registered sections.
+
+```php
+
+```
 
 ## hasSection
 
 Check if section exists.
 
+```php
+
+```
+
 ## setStacks
 
 Set registered stacks.
+
+```php
+
+```
 
 ## getStacks
 
 Get registered stacks.
 
+```php
+
+```
+
 ## hasStack
 
 Check if stack exists.
+
+```php
+
+```
