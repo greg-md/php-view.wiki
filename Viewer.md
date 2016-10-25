@@ -1,3 +1,4 @@
+# `\Greg\View\Viewer`
 
 ```php
 \Greg\View\Viewer implements \ArrayAccess use \Greg\Support\Accessor\ArrayAccessTrait
