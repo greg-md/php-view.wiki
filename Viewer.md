@@ -23,10 +23,10 @@ $response->send();
 Below is a list of supported methods of the Viewer:
 
 * [__construct](#__construct) - Constructor of the [Viewer]().
-* [render](#render) - Render a template and return an [Response]().
-* [renderIfExists](#renderifexists) - Render a template if exists and return an [Response]().
-* [renderContent](#rendercontent) - Render a template and return its content.
-* [renderContentIfExists](#rendercontentifexists) - Render a template if exists and return its content.
+* [render](#render) - Render template and return an [Response]().
+* [renderIfExists](#renderifexists) - Render template if exists and return an [Response]().
+* [renderContent](#rendercontent) - Render template and return its content.
+* [renderContentIfExists](#rendercontentifexists) - Render template if exists and return its content.
 * [getRenderer](#getrenderer) - Get [ViewRenderer]() of the template.
 * [getRendererIfExists](#getrendererifexists) - Get [ViewRenderer]() of the template if exists.
 * [assign](#assign) - Assign parameters to all templates.
@@ -65,7 +65,7 @@ $viewer = new \Greg\View\Viewer('./views', [
 
 ## render
 
-Render a template and return an instance of `\Greg\Support\Http\Response` object.
+Render template and return an [Response]().
 
 ```php
 render(string $name, array $params = []): \Greg\Support\Http\Response
@@ -88,11 +88,11 @@ $response->send();
 
 ## renderIfExists
 
-Render a template if exists and return an instance of `\Greg\Support\Http\Response` object. See [`render`](#render) method.
+Render template if exists and return an [Response](). See [`render`](#render) method.
 
 ## renderContent
 
-Render a template and return its content.
+Render template and return its content.
 
 ```php
 renderContent(string $name, array $params = []): string
@@ -111,11 +111,11 @@ echo $viewer->renderContent('home', [
 
 ## renderContentIfExists
 
-Render a template if exists and return its content. See [`renderContent`](#rendercontent) method.
+Render template if exists and return its content. See [`renderContent`](#rendercontent) method.
 
 ## getRenderer
 
-Get an instance of `\Greg\View\ViewRenderer` by template name.
+Get [ViewRenderer]() of the template.
 
 ```php
 getRenderer(string $name, array $params = []): \Greg\View\ViewRenderer
@@ -124,7 +124,7 @@ getRenderer(string $name, array $params = []): \Greg\View\ViewRenderer
 `$name` - Template name, relative to registered paths;  
 `$params` - Template parameters. Will be available only in this template.
 
-Return an instance of `\Greg\View\ViewRenderer`.
+Return an instance of `\Greg\View\ViewRenderer` object.
 
 _Example:_
 
@@ -138,7 +138,7 @@ echo $renderer->load();
 
 ## getRendererIfExists
 
-Get an instance of `\Greg\View\ViewRenderer` by template name if template exists. See [`getRenderer`](#getrenderer) method.
+Get [ViewRenderer]() of the template if exists. See [`getRenderer`](#getrenderer) method.
 
 ## assign
 
