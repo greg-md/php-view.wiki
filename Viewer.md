@@ -30,6 +30,7 @@ Below is a list of supported methods of the [Viewer]():
 * [getRenderer](#getrenderer) - Get [ViewRenderer](#) of the template;
 * [getRendererIfExists](#getrendererifexists) - Get [ViewRenderer](#) of the template if exists;
 * [assign](#assign) - Assign parameters to all templates;
+* [getParams](#getparams) - Get all assigned params;
 * [setPaths](#setpaths) - Replace templates directories;
 * [addPaths](#addpaths) - Add new templates directories;
 * [addPath](#addpath) - Add new template directory;
@@ -160,6 +161,14 @@ $viewer->assign([
     'position' => 'Web Developer',
     'website' => 'http://greg.md/',
 ]);
+```
+
+## getParams
+
+Get all assigned params.
+
+```php
+getParams(): array
 ```
 
 ## setPaths
