@@ -20,7 +20,7 @@ $response->send();
 
 # Methods:
 
-Below is a list of supported methods of the Viewer:
+Below is a list of supported methods of the [Viewer]():
 
 * [__construct](#__construct) - Constructor of the [Viewer]().
 * [render](#render) - Render template and return an [Response]().
