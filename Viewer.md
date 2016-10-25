@@ -100,7 +100,7 @@ getRenderer(string $name, array $params = []): \Greg\View\ViewRenderer
 `$name` - Template name, relative to registered paths;  
 `$params` - Template parameters. Will be available only in this template.
 
-**Return:** An instance of `\Greg\View\ViewRenderer`.
+Return an instance of `\Greg\View\ViewRenderer`.
 
 **Example:**
 
