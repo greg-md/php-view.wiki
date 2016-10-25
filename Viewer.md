@@ -174,9 +174,13 @@ Get templates directories.
 getPaths(): array
 ```
 
-#### `addExtension(string $extension, \Greg\View\CompilerInterface|callable $compiler = null): $this`
+## addExtension
 
 Add new extension.
+
+```php
+addExtension(string $extension, \Greg\View\CompilerInterface|callable $compiler = null): $this
+```
 
 **Arguments:**
 
@@ -193,13 +197,21 @@ $viewer->addExtension('.blade.php', function (Viewer $viewer) {
 });
 ```
 
-#### `getExtensions(): string[]`
+## getExtensions
 
 Get all known extensions.
 
-#### `getCompiler(string $extension): \Greg\View\CompilerInterface`
+```php
+getExtensions(): string[]
+```
+
+## getCompiler
 
 Get compiler by extension.
+
+```php
+getCompiler(string $extension): \Greg\View\CompilerInterface
+```
 
 **Arguments:**
 
@@ -213,29 +225,49 @@ $compiler = $viewer->getCompiler('.blade.php');
 $file = $compiler->getCompiledFile();
 ```
 
-#### `getCompilers(): \Greg\View\CompilerInterface[]`
+## getCompilers
 
 Get all registered compilers.
 
-#### `getCompilersExtensions(): string[]`
+```php
+getCompilers(): \Greg\View\CompilerInterface[]
+```
+
+## getCompilersExtensions
 
 Get all extensions which have compilers.
 
-#### `getFile(string $name): string`
+```php
+getCompilersExtensions(): string[]
+```
+
+## getFile
 
 Get file path by template name.
+
+```php
+getFile(string $name): string
+```
 
 **Arguments:**
 
 `$name` - Template name.
 
-#### `clearCompiledFiles(): $this`
+## clearCompiledFiles
 
 Clear all compiled files.
 
-#### `directive(string $name, callable $callable): $this`
+```php
+clearCompiledFiles(): $this
+```
+
+## directive
 
 Register a new directive.
+
+```php
+directive(string $name, callable $callable): $this
+```
 
 **Arguments:**
 
@@ -250,9 +282,13 @@ $viewer->directive('alert', function($message) {
 });
 ```
 
-#### `format(string $name, mixed ...$args): mixed`
+## format
 
 Execute a directive.
+
+```php
+format(string $name, mixed ...$args): mixed
+```
 
 **Arguments:**
 
