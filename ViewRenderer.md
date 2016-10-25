@@ -21,10 +21,10 @@ Below is a list of supported methods of the [ViewRenderer]():
 * [__construct](#__construct) - Constructor of the [ViewRenderer]();
 * [render](#render) - Render template with existent params and returns its content;
 * [renderIfExists](#renderifexists) - Render template with existent params if exists and returns its content;
-* [partial](#partial) - Render template with new params and returns its content;
-* [partialIfExists](#partialifexists) - Render template with new params if exists and returns its content;
-* [each](#each) - Render template for each element in the array and returns joined contents;
-* [eachIfExists](#eachifexists) - Render template for each element in the array if exists and returns joined contents;
+* [partial](#partial) - Render template and returns its content;
+* [partialIfExists](#partialifexists) - Render template if exists and returns its content;
+* [each](#each) - Render template for each element in array and returns joined contents;
+* [eachIfExists](#eachifexists) - Render template if exists, for each element in array and returns joined contents;
 * [extend](#extend) - Extend template;
 * [content](#content) - Display registered content;
 * [section](#section) - Start or register a new section;
