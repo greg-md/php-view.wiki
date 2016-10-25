@@ -54,8 +54,8 @@ Below is a list of supported methods of the [ViewRenderer]():
 * [getSections](#getsections) - Get registered sections;
 * [hasSection](#hassection) - Check if section exists;
 * [setStacks](#setstacks) - Set registered stacks;
-* [getStacks](#getstacks) - Get registered stacks.
-* [hasStack](#hasstack) - Check if stack exists;
+* [getStacks](#getstacks) - Get registered stacks;
+* [hasStack](#hasstack) - Check if stack exists.
 
 ## __construct 
 
@@ -104,62 +104,124 @@ Render template with existing params if template exists. See [`render`](#render)
 
 ## partial
 
+Render template.
+
 ## partialIfExists
+
+Render template if exists. See [`partial`](#partial) method.
 
 ## each
 
+Render template for each element in array.
+
 ## eachIfExists
+
+Render template for each element in array if template exists.
 
 ## extend
 
+Extend template.
+
 ## content
+
+Display registered content.
 
 ## section
 
+Start or register a new section.
+
 ## parent
+
+Display parent section.
 
 ## endSection
 
+Finish and register current section content.
+
 ## show
+
+Finish and display current section content.
 
 ## displaySection
 
+Display section content.
+
 ## push
+
+Start or add content in a stack.
 
 ## endPush
 
+Finish and add content in a stack.
+
 ## stack
+
+Display stack contents.
 
 ## format
 
+Execute a directive registered in the [Viewer](/greg-md/php-view/wiki/Viewer).
+
 ## setViewer
+
+Set [Viewer](/greg-md/php-view/wiki/Viewer).
 
 ## getViewer
 
+Get [Viewer](/greg-md/php-view/wiki/Viewer).
+
 ## setParams
+
+Set registered params.
 
 ## getParams
 
+Get registered params.
+
 ## setFile
+
+Set registered file.
 
 ## getFile
 
+Get registered file.
+
 ## setExtended
+
+Set extended template.
 
 ## getExtended
 
+Get extended template.
+
 ## setContent
+
+Set registered content.
 
 ## getContent
 
+Get registered content.
+
 ## setSections
+
+Set registered sections.
 
 ## getSections
 
+Get registered sections.
+
 ## hasSection
+
+Check if section exists.
 
 ## setStacks
 
+Set registered stacks.
+
 ## getStacks
 
+Get registered stacks.
+
 ## hasStack
+
+Check if stack exists.
