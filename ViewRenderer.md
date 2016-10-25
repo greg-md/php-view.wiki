@@ -14,6 +14,8 @@ $renderer = new \Greg\View\ViewRenderer($viewer, __DIR__ . '/home.php', [
 $renderer->section('header', 'I am a header!');
 
 $renderer->setContent('I am a content!');
+
+$content = (new ViewRendererLoader($renderer))->_l_o_a_d_();
 ```
 
 # Methods:
