@@ -5,4 +5,4 @@ This is official documentation of [greg-md/php-view](https://github.com/greg-md/
 ## Table of contents
 
 * [Viewer](Viewer) - The main class which initializes a new view manager.
-* [ViewRenderer](Viewer) - Works directly with templates.
+* [ViewRenderer](ViewRenderer) - Works directly with templates.
