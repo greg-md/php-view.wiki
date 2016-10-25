@@ -1,10 +1,12 @@
-# `\Greg\View\Viewer`
-
-```php
-\Greg\View\Viewer implements \ArrayAccess use \Greg\Support\Accessor\ArrayAccessTrait
-```
+# Viewer Documentation
 
 `\Greg\View\Viewer` is the main class which initialize a new view manager.
+
+```php
+\Greg\View\Viewer implements \ArrayAccess
+```
+
+**Use:** `\Greg\Support\Accessor\ArrayAccessTrait`
 
 **Example:**
 
@@ -18,20 +20,30 @@ $response = $viewer->render('home', [
 $response->send();
 ```
 
-### Methods:
+# Methods:
 
-#### `__construct(string|array $path, array $params = [])` 
+There is a list of supported methods for of the Viewer.
+
+## __construct 
 
 This is the constructor of the Viewer.
+
+```php
+__construct(string|array $path, array $params = [])
+```
 
 **Arguments:**
 
 `$path` - Templates directory;  
 `$params` - This parameters will be assigned in all templates.
 
-#### `render(string $name, array $params = [], boolean $returnAsString = false)`
+## render
 
 Render a template by name.
+
+```php
+render(string $name, array $params = [], boolean $returnAsString = false)
+```
 
 **Arguments:**
 
@@ -39,7 +51,7 @@ Render a template by name.
 `$params` - Template parameters. Will be available only in this template.  
 `$returnAsString` - If `true`, returned content will be a string, otherwise will return an `\Greg\Support\Http\Response` object.
 
-**Response: `\Greg\Support\Http\Response|string`**
+**Response:** `\Greg\Support\Http\Response`, `string`
 
 **Example:**
 
@@ -51,20 +63,24 @@ $response = $viewer->render('home', [
 $response->send();
 ```
 
-#### `renderIfExists(string $name, array $params = [], boolean $returnAsString = false)`
+## renderIfExists
 
 Render a template by name if template exists. See `render` method.
 
-#### `getRenderer(string $name, array $params = [])`
+## getRenderer
 
 Get an instance of `\Greg\View\ViewRenderer` by template name.
+
+```php
+getRenderer(string $name, array $params = [])
+```
 
 **Arguments:**
 
 `$name` - Template name, relative to registered paths;  
 `$params` - Template parameters. Will be available only in this template.
 
-**Response: `\Greg\View\ViewRenderer`**
+**Response:** `\Greg\View\ViewRenderer`
 
 **Example:**
 
