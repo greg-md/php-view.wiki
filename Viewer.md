@@ -50,6 +50,14 @@ This is the constructor of the Viewer.
 __construct(string|array $path, array $params = [])
 ```
 
+_Example:_
+
+```php
+$viewer = new \Greg\View\Viewer('./views', [
+    'repository' => 'greg-md/php-view',
+]);
+```
+
 `$path` - Templates directory;  
 `$params` - This parameters will be assigned in all templates.
 
