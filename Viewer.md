@@ -92,13 +92,17 @@ $renderer = $viewer->getRenderer('home', [
 echo $renderer->load();
 ```
 
-#### `getRendererIfExists(string $name, array $params = [])`
+## getRendererIfExists
 
 Get an instance of `\Greg\View\ViewRenderer` by template name if template exists. See `getRenderer` method.
 
-#### `assign(string|array $key, string $value = null): $this`
+## assign
 
 Assign parameters to all templates.
+
+```php
+assign(string|array $key, string $value = null): $this
+```
 
 **Arguments:**
 
@@ -116,9 +120,13 @@ $viewer->assign([
 ]);
 ```
 
-#### `setPaths(array $paths): $this`
+## setPaths
 
 Replace templates directories.
+
+```php
+setPaths(array $paths): $this
+```
 
 **Arguments:**
 
@@ -132,13 +140,21 @@ $viewer->setPaths([
 ]);
 ```
 
-#### `addPaths(array $paths): $this`
+## addPaths
 
 Add new templates directories. See `setPaths` method.
 
-#### `addPath(string $path): $this`
+```php
+addPaths(array $paths): $this
+```
+
+## addPath
 
 Add new template directory.
+
+```php
+addPath(string $path): $this
+```
 
 **Arguments:**
 
@@ -150,9 +166,13 @@ Add new template directory.
 $viewer->addPath('./views');
 ```
 
-#### `getPaths(): array`
+## getPaths
 
 Get templates directories.
+
+```php
+getPaths(): array
+```
 
 #### `addExtension(string $extension, \Greg\View\CompilerInterface|callable $compiler = null): $this`
 
