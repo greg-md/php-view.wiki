@@ -4,14 +4,10 @@
 
 _Example:_
 
-```php
-$viewer = new \Greg\View\Viewer('./views');
-
-$renderer = new \Greg\View\ViewRenderer($viewer, __DIR__ . '/home.php', [
-    'author' => 'Greg',
-]);
-
-echo $renderer->render('home');
+```html
+<div class="content">
+    <?php echo $this->content()?>
+</div>
 ```
 
 # Methods:
