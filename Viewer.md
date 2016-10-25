@@ -1,12 +1,10 @@
 # Viewer Documentation
 
-`\Greg\View\Viewer` is the main class which initializes a new view manager.
+[`\Greg\View\Viewer`]() is the main class which initializes a new view manager.
 
-```php
-\Greg\View\Viewer implements \ArrayAccess
-```
+Implements [`\ArrayAccess`](http://php.net/manual/en/class.arrayaccess.php).
 
-**Use:** `\Greg\Support\Accessor\ArrayAccessTrait`
+Use [`\Greg\Support\Accessor\ArrayAccessTrait`](#).
 
 **Example:**
 
