@@ -42,16 +42,14 @@ __construct(string|array $path, array $params = [])
 Render a template by name.
 
 ```php
-render(string $name, array $params = [], boolean $returnAsString = false)
+render(string $name, array $params = [], boolean $returnAsString = false): \Greg\Support\Http\Response|string
 ```
 
 **Arguments:**
 
 `$name` - Template name, relative to registered paths;  
 `$params` - Template parameters. Will be available only in this template.  
-`$returnAsString` - If `true`, returned content will be a string, otherwise will return an `\Greg\Support\Http\Response` object.
-
-**Response:** `\Greg\Support\Http\Response`, `string`
+`$returnAsString` - If `true`, returned content will be a string, otherwise will return an instance of `\Greg\Support\Http\Response` object.
 
 **Example:**
 
@@ -72,7 +70,7 @@ Render a template by name if template exists. See [`render`](#render) method.
 Get an instance of `\Greg\View\ViewRenderer` by template name.
 
 ```php
-getRenderer(string $name, array $params = [])
+getRenderer(string $name, array $params = []): \Greg\View\ViewRenderer
 ```
 
 **Arguments:**
@@ -80,7 +78,7 @@ getRenderer(string $name, array $params = [])
 `$name` - Template name, relative to registered paths;  
 `$params` - Template parameters. Will be available only in this template.
 
-**Response:** `\Greg\View\ViewRenderer`
+**Return:** An instance of `\Greg\View\ViewRenderer`.
 
 **Example:**
 
