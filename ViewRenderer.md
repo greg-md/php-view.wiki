@@ -1,14 +1,6 @@
 # ViewRenderer Documentation
 
-[`\Greg\View\ViewRenderer`]() works directly with templates.
-
-_Example:_
-
-```html
-<div class="content">
-    <?php echo $this->content()?>
-</div>
-```
+[`\Greg\View\ViewRenderer`]() works directly with templates, via `$this` property.
 
 # Methods:
 
