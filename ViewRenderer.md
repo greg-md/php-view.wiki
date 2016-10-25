@@ -2,6 +2,20 @@
 
 [`\Greg\View\ViewRenderer`]() works directly with templates, via `$this` property.
 
+_Example:_
+
+```php
+$viewer = new \Greg\View\Viewer('./views');
+
+$renderer = new \Greg\View\ViewRenderer($viewer, __DIR__ . '/home.php', [
+    'author' => 'Greg',
+]);
+
+$renderer->section('header', 'I am a header!');
+
+$renderer->setContent('I am a content!');
+```
+
 # Methods:
 
 Below is a list of supported methods of the [ViewRenderer]():
