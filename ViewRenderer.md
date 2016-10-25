@@ -38,7 +38,7 @@ Below is a list of supported methods of the [ViewRenderer]():
 * [format](#format) - Execute a directive registered in the [Viewer](/greg-md/php-view/wiki/Viewer).
 * [load](#load) - Load current template;
 
-Other methods:
+Other secundary methods:
 
 * [getExtended](#getextended) - Get extended template;
 * [setContent](#setcontent) - Set content;
