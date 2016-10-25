@@ -139,7 +139,7 @@ extend(string $name): $this
 Display registered content.
 
 ```php
-content(): string
+content(): $this
 ```
 
 ## section
