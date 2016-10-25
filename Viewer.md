@@ -185,7 +185,7 @@ addExtension(string $extension, \Greg\View\CompilerInterface|callable $compiler 
 **Arguments:**
 
 `$extension` - Template extension.  
-`$compiler` - Template compiler.
+`$compiler` - Template compiler. Could be an instance of `\Greg\View\CompilerInterface` or a callable function that returns that instance.
 
 **Example:**
 
