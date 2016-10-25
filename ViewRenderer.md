@@ -24,3 +24,4 @@ Below is a list of supported methods of the [ViewRenderer]():
 * [partial](#partial) - Render template with new params and returns its content;
 * [partialIfExists](#partialifexists) - Render template with new params if exists and returns its content;
 * [each](#each) - Render template for each element in the array and returns joined contents;
+* [eachIfExists](#eachifexists) - Render template for each element in the array if exists and returns joined contents;
