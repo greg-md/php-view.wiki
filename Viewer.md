@@ -41,6 +41,7 @@ Below is a list of supported methods of the [Viewer]():
 * [getCompilersExtensions](#getcompilersextensions) - Get all extensions which has compilers;
 * [clearCompiledFiles](#clearcompiledfiles) - Clear all compiled files;
 * [directive](#directive) - Register a new directive;
+* [hasDirective](#hasdirective) - Check if directive exists;
 * [format](#format) - Execute a directive;
 * [getRenderer](#getrenderer) - Get [ViewRenderer](#) of the template;
 * [getRendererIfExists](#getrendererifexists) - Get [ViewRenderer](#) of the template if exists.
@@ -296,6 +297,14 @@ _Example:_
 $viewer->directive('alert', function($message) {
     echo '<script>alert("' . $message . '");</script>';
 });
+```
+
+## hasDirective
+
+Check if directive exists.
+
+```php
+hasDirective($name): boolean
 ```
 
 ## format
