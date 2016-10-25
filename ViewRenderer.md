@@ -1,3 +1,4 @@
+
 # ViewRenderer Documentation
 
 [`\Greg\View\ViewRenderer`]() works directly with templates, via `$this` property.
@@ -23,8 +24,8 @@ $content = (new ViewRendererLoader($renderer))->_l_o_a_d_();
 Below is a list of supported methods of the [ViewRenderer]():
 
 * [__construct](#__construct) - Constructor of the [ViewRenderer]();
-* [render](#render) - Render template with existing params;
-* [renderIfExists](#renderifexists) - Render template with existing params if template exists;
+* [render](#render) - Render template with existing parameters;
+* [renderIfExists](#renderifexists) - Render template with existing parameters if template exists;
 * [partial](#partial) - Render template;
 * [partialIfExists](#partialifexists) - Render template if exists;
 * [each](#each) - Render template for each element in array;
@@ -42,8 +43,8 @@ Below is a list of supported methods of the [ViewRenderer]():
 * [format](#format) - Execute a directive registered in the [Viewer](/greg-md/php-view/wiki/Viewer);
 * [setViewer](#setciewer) - Set [Viewer](/greg-md/php-view/wiki/Viewer);
 * [getViewer](#getviewer) - Get [Viewer](/greg-md/php-view/wiki/Viewer);
-* [setParams](#setparams) - Set registered params;
-* [getParams](#getparams) - Get registered params;
+* [setParams](#setparams) - Set registered parameters;
+* [getParams](#getparams) - Get registered parameters;
 * [setFile](#setfile) - Set registered file;
 * [getFile](#getfile) - Get registered file;
 * [setExtended](#setextended) - Set extended template;
@@ -67,7 +68,7 @@ __construct(Viewer $viewer, string $file, array $params = [])
 
 `$viewer` - [Viewer](/greg-md/php-view/wiki/Viewer);  
 `$file` - Template file;  
-`$params` - Template params.
+`$params` - Template parameters.
 
 _Example:_
 
@@ -81,7 +82,7 @@ $renderer = new \Greg\View\ViewRenderer($viewer, __DIR__ . '/home.php', [
 
 ## render
 
-Render template with existing params.
+Render template with existing parameters.
 
 ```php
 render(string $name, array $params = []): string
@@ -100,7 +101,7 @@ echo $renderer->render('header', [
 
 ## renderIfExists
 
-Render template with existing params if template exists. See [`render`](#render) method.
+Render template with existing parameters if template exists. See [`render`](#render) method.
 
 ## partial
 
@@ -109,6 +110,9 @@ Render template.
 ```php
 partial(string $name, array $params = []): string
 ```
+
+`$name` - Template name, relative to registered paths;  
+`$params` - Template parameters. Will be available only in this template.
 
 ## partialIfExists
 
@@ -119,8 +123,13 @@ Render template if exists. See [`partial`](#partial) method.
 Render template for each element in array.
 
 ```php
-each(string $name, array $values, string $valueName = null, string $emptyName = null, array $params = []): string
+each(string $name, array $values, string $valueKeyName = null, string $emptyName = null, array $params = []): string
 ```
+
+`$name` - Template name, relative to registered paths;  
+`$values` - Values which will be injected in the loop.  
+`$emptyName` - Template name to be displayed when $values are empty.  
+`$params` - Template parameters. Will be available only in this template.
 
 ## eachIfExists
 
@@ -232,7 +241,7 @@ getViewer(): \Greg\View\Viewer
 
 ## setParams
 
-Set registered params.
+Set registered parameters.
 
 ```php
 setParams(array $params): $this
@@ -240,7 +249,7 @@ setParams(array $params): $this
 
 ## getParams
 
-Get registered params.
+Get registered parameters.
 
 ```php
 getParams(): array
