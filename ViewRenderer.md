@@ -36,3 +36,17 @@ Below is a list of supported methods of the [ViewRenderer]():
 * [endPush](#endpush) - Finish and add content in a stack;
 * [stack](#stack) - Display stack contents;
 * [format](#format) - Execute a directive registered in the [Viewer](/greg-md/php-view/wiki/Viewer).
+* [load](#load) - Load current template;
+
+Other methods:
+
+* [getExtended](#getextended) - Get extended template;
+* [setContent](#setcontent) - Set content;
+* [getContent](#getcontent) - Get content;
+* [hasStack](#hasstack) - Check if stack exists;
+* [setSections](#setsections) - Replace sections;
+* [getSections](#getsections) - Get sections;
+* [hasSection](#hassection) - Check if section stacks;
+* [setStacks](#setstacks) - Replace stacks;
+* [getStacks](#getstacks) - Get stacks;
+
