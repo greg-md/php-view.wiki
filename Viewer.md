@@ -251,6 +251,8 @@ getCompiler(string $extension): \Greg\View\CompilerInterface
 
 `$extension` - Template extension.
 
+Return an interface of `\Greg\View\CompilerInterface`.
+
 _Example:_
 
 ```php
