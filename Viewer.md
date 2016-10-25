@@ -269,7 +269,7 @@ Get all registered compilers.
 getCompilers(): \Greg\View\CompilerInterface[]
 ```
 
-Returns an array of `\Greg\View\CompilerInterface` interfaces.
+Returns an array of [`\Greg\View\CompilerInterface`](#) interfaces.
 
 ## getCompilersExtensions
 
