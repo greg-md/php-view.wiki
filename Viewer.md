@@ -6,7 +6,7 @@ Implements [`\ArrayAccess`](http://php.net/manual/en/class.arrayaccess.php).
 
 Using traits [`\Greg\Support\Accessor\ArrayAccessTrait`](#).
 
-**Example:**
+_Example:_
 
 ```php
 $viewer = new \Greg\View\Viewer('./views');
@@ -50,8 +50,6 @@ This is the constructor of the Viewer.
 __construct(string|array $path, array $params = [])
 ```
 
-**Arguments:**
-
 `$path` - Templates directory;  
 `$params` - This parameters will be assigned in all templates.
 
@@ -63,13 +61,11 @@ Render a template by name.
 render(string $name, array $params = [], boolean $returnAsString = false): \Greg\Support\Http\Response|string
 ```
 
-**Arguments:**
-
 `$name` - Template name, relative to registered paths;  
 `$params` - Template parameters. Will be available only in this template.  
 `$returnAsString` - If `true`, returned content will be a string, otherwise will return an instance of `\Greg\Support\Http\Response` object.
 
-**Example:**
+_Example:_
 
 ```php
 $response = $viewer->render('home', [
@@ -90,8 +86,6 @@ Get an instance of `\Greg\View\ViewRenderer` by template name.
 ```php
 getRenderer(string $name, array $params = []): \Greg\View\ViewRenderer
 ```
-
-**Arguments:**
 
 `$name` - Template name, relative to registered paths;  
 `$params` - Template parameters. Will be available only in this template.
@@ -120,8 +114,6 @@ Assign parameters to all templates.
 assign(string|array $key, string $value = null): $this
 ```
 
-**Arguments:**
-
 `$key` - Parameter key or an array of parameters;  
 `$value` - Parameter value if `$key` is not an array.  
 
@@ -143,8 +135,6 @@ Replace templates directories.
 ```php
 setPaths(array $paths): $this
 ```
-
-**Arguments:**
 
 `$paths` - Templates directories.  
 
@@ -172,8 +162,6 @@ Add new template directory.
 addPath(string $path): $this
 ```
 
-**Arguments:**
-
 `$path` - Template directory.  
 
 **Example:**
@@ -197,8 +185,6 @@ Add new extension.
 ```php
 addExtension(string $extension, \Greg\View\CompilerInterface|callable $compiler = null): $this
 ```
-
-**Arguments:**
 
 `$extension` - Template extension.  
 `$compiler` - Template compiler. Could be an instance of `\Greg\View\CompilerInterface` or a callable function that returns that instance.
@@ -228,8 +214,6 @@ Get compiler by extension.
 ```php
 getCompiler(string $extension): \Greg\View\CompilerInterface
 ```
-
-**Arguments:**
 
 `$extension` - Template extension.
 
@@ -265,8 +249,6 @@ Get file path by template name.
 getFile(string $name): string
 ```
 
-**Arguments:**
-
 `$name` - Template name.
 
 ## clearCompiledFiles
@@ -284,8 +266,6 @@ Register a new directive.
 ```php
 directive(string $name, callable $callable): $this
 ```
-
-**Arguments:**
 
 `$name` - Directive name;  
 `$callable` - Directive executive function.
@@ -305,8 +285,6 @@ Execute a directive.
 ```php
 format(string $name, mixed ...$args): mixed
 ```
-
-**Arguments:**
 
 `$name` - Directive name;  
 `...$args` - Directive arguments.
