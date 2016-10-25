@@ -43,8 +43,6 @@ Below is a list of supported methods of the [Viewer]():
 * [directive](#directive) - Register a new directive;
 * [hasDirective](#hasdirective) - Check if directive exists;
 * [format](#format) - Execute a directive;
-* [getRenderer](#getrenderer) - Get [ViewRenderer](#) of the template;
-* [getRendererIfExists](#getrendererifexists) - Get [ViewRenderer](#) of the template if exists.
 
 ## __construct 
 
@@ -323,30 +321,3 @@ _Example:_
 ```php
 $viewer->format('alert', 'I am an alert message!');
 ```
-
-## getRenderer
-
-Get [ViewRenderer](#) of the template.
-
-```php
-getRenderer(string $name, array $params = []): \Greg\View\ViewRenderer
-```
-
-`$name` - Template name, relative to registered paths;  
-`$params` - Template parameters. Will be available only in this template.
-
-Returns an instance of [`\Greg\View\ViewRenderer`](#) object.
-
-_Example:_
-
-```php
-$renderer = $viewer->getRenderer('home', [
-    'author' => 'Greg',
-]);
-
-echo $renderer->load();
-```
-
-## getRendererIfExists
-
-Get [ViewRenderer](#) of the template if exists. See [`getRenderer`](#getrenderer) method.
