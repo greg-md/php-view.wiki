@@ -2,9 +2,9 @@
 
 [`\Greg\View\Viewer`]() is the main class which initializes a new view manager.
 
-_Implements:_ [`\ArrayAccess`](http://php.net/manual/en/class.arrayaccess.php).
+Implements: [`\ArrayAccess`](http://php.net/manual/en/class.arrayaccess.php).
 
-_Using traits:_ [`\Greg\Support\Accessor\ArrayAccessTrait`](#).
+Using traits: [`\Greg\Support\Accessor\ArrayAccessTrait`](#).
 
 _Example:_
 
