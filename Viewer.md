@@ -23,8 +23,10 @@ $response->send();
 Below is a list of supported methods of the Viewer:
 
 * [__construct](#__construct) - Constructor of the Viewer.
-* [render](#render) - Render a template by name.
-* [renderIfExists](#renderifexists) - Render a template by name if template exists.
+* [render](#render) - Render a template by name and return an instance of `\Greg\Support\Http\Response` object.
+* [renderIfExists](#renderifexists) - Render a template by name if template exists and return an instance of `\Greg\Support\Http\Response` object.
+* [renderContent](#rendercontent) - Render a template by name and return its content.
+* [renderContentIfExists](#rendercontentifexists) - Render a template by name if template exists and return its content.
 * [getRenderer](#getrenderer) - Get an instance of `\Greg\View\ViewRenderer` by template name.
 * [getRendererIfExists](#getrendererifexists) - Get an instance of `\Greg\View\ViewRenderer` by template name if template exists.
 * [assign](#assign) - Assign parameters to all templates.
@@ -66,14 +68,13 @@ $viewer = new \Greg\View\Viewer('./views', [
 Render a template by name.
 
 ```php
-render(string $name, array $params = [], boolean $returnAsString = false): \Greg\Support\Http\Response|string
+render(string $name, array $params = []): \Greg\Support\Http\Response
 ```
 
 `$name` - Template name, relative to registered paths;  
-`$params` - Template parameters. Will be available only in this template.  
-`$returnAsString` - Flag to return content as string.
+`$params` - Template parameters. Will be available only in this template.
 
-Return `string` if `$returnAsString` is `true`, otherwise will return an instance of `\Greg\Support\Http\Response` object.
+Return an instance of `\Greg\Support\Http\Response` object.
 
 _Example:_
 
@@ -88,6 +89,29 @@ $response->send();
 ## renderIfExists
 
 Render a template by name if template exists. See [`render`](#render) method.
+
+## renderContent
+
+Render a template by name.
+
+```php
+renderContent(string $name, array $params = []): string
+```
+
+`$name` - Template name, relative to registered paths;  
+`$params` - Template parameters. Will be available only in this template.
+
+_Example:_
+
+```php
+echo $viewer->renderContent('home', [
+    'author' => 'Greg',
+]);
+```
+
+## renderContentIfExists
+
+Render a template by name if template exists. See [`renderContent`](#rendercontent) method.
 
 ## getRenderer
 
