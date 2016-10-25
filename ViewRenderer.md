@@ -11,6 +11,8 @@ $renderer = new \Greg\View\ViewRenderer($viewer, __DIR__ . '/home.php', [
     'author' => 'Greg',
 ]);
 
+$renderer->section('header', 'I am a header!');
+
 echo $renderer->render('home');
 ```
 
