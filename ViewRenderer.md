@@ -59,7 +59,7 @@ Below is a list of supported methods of the [ViewRenderer]():
 
 ## __construct 
 
-This is the constructor of the ViewRenderer.
+This is the constructor of the [ViewRenderer]();
 
 ```php
 __construct(Viewer $viewer, $file, array $params = [])
@@ -76,5 +76,24 @@ $viewer = new \Greg\View\Viewer('./views');
 
 $renderer = new \Greg\View\ViewRenderer($viewer, __DIR__ . '/home.php', [
     'author' => 'Greg',
+]);
+```
+
+## render
+
+Render template with existent params.
+
+```php
+render($name, array $params = []): string
+```
+
+`$name` - Template name, relative to registered paths;  
+`$params` - Template parameters. Will be available only in this template.
+
+_Example:_
+
+```php
+echo $renderer->render('header', [
+    'title' => 'I am a header!',
 ]);
 ```
