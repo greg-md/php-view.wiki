@@ -24,7 +24,7 @@ Below is a list of supported methods of the [ViewRenderer]():
 * [partial](#partial) - Render template and returns its content;
 * [partialIfExists](#partialifexists) - Render template if exists and returns its content;
 * [each](#each) - Render template for each element in array and returns joined contents;
-* [eachIfExists](#eachifexists) - Render template if exists, for each element in array and returns joined contents;
+* [eachIfExists](#eachifexists) - Render template if exists, for each element in array and returns contents joined;
 * [extend](#extend) - Extend template;
 * [content](#content) - Display registered content;
 * [section](#section) - Start or register a new section;
