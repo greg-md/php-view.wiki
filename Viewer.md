@@ -22,7 +22,7 @@ $response->send();
 
 # Methods:
 
-There is a list of supported methods for of the Viewer.
+Below is a list of supported methods of the Viewer.
 
 ## __construct 
 
