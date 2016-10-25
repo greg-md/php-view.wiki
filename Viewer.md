@@ -142,7 +142,7 @@ $viewer->setPaths([
 
 ## addPaths
 
-Add new templates directories. See [`setPaths`][#setPaths] method.
+Add new templates directories. See [`setPaths`](#setPaths) method.
 
 ```php
 addPaths(array $paths): $this
