@@ -27,8 +27,6 @@ Below is a list of supported methods of the [Viewer]():
 * [renderIfExists](#renderifexists) - Render template if exists and returns an [Response](#);
 * [renderContent](#rendercontent) - Render template and return its content;
 * [renderContentIfExists](#rendercontentifexists) - Render template if exists and return its content;
-* [getRenderer](#getrenderer) - Get [ViewRenderer](#) of the template;
-* [getRendererIfExists](#getrendererifexists) - Get [ViewRenderer](#) of the template if exists;
 * [assign](#assign) - Assign parameters to all templates;
 * [getParams](#getparams) - Get all assigned params;
 * [setPaths](#setpaths) - Replace templates directories;
@@ -43,7 +41,9 @@ Below is a list of supported methods of the [Viewer]():
 * [getFile](#getfile) - Get file path by template name;
 * [clearCompiledFiles](#clearcompiledfiles) - Clear all compiled files;
 * [directive](#directive) - Register a new directive;
-* [format](#format) - Execute a directive.
+* [format](#format) - Execute a directive;
+* [getRenderer](#getrenderer) - Get [ViewRenderer](#) of the template;
+* [getRendererIfExists](#getrendererifexists) - Get [ViewRenderer](#) of the template if exists.
 
 ## __construct 
 
@@ -113,33 +113,6 @@ echo $viewer->renderContent('home', [
 ## renderContentIfExists
 
 Render template if exists and return its content. See [`renderContent`](#rendercontent) method.
-
-## getRenderer
-
-Get [ViewRenderer](#) of the template.
-
-```php
-getRenderer(string $name, array $params = []): \Greg\View\ViewRenderer
-```
-
-`$name` - Template name, relative to registered paths;  
-`$params` - Template parameters. Will be available only in this template.
-
-Returns an instance of [`\Greg\View\ViewRenderer`](#) object.
-
-_Example:_
-
-```php
-$renderer = $viewer->getRenderer('home', [
-    'author' => 'Greg',
-]);
-
-echo $renderer->load();
-```
-
-## getRendererIfExists
-
-Get [ViewRenderer](#) of the template if exists. See [`getRenderer`](#getrenderer) method.
 
 ## assign
 
@@ -341,3 +314,30 @@ _Example:_
 ```php
 $viewer->format('alert', 'I am an alert message!');
 ```
+
+## getRenderer
+
+Get [ViewRenderer](#) of the template.
+
+```php
+getRenderer(string $name, array $params = []): \Greg\View\ViewRenderer
+```
+
+`$name` - Template name, relative to registered paths;  
+`$params` - Template parameters. Will be available only in this template.
+
+Returns an instance of [`\Greg\View\ViewRenderer`](#) object.
+
+_Example:_
+
+```php
+$renderer = $viewer->getRenderer('home', [
+    'author' => 'Greg',
+]);
+
+echo $renderer->load();
+```
+
+## getRendererIfExists
+
+Get [ViewRenderer](#) of the template if exists. See [`getRenderer`](#getrenderer) method.
