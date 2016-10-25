@@ -1,5 +1,5 @@
 # Welcome to the php-view wiki!
 
-## Documentation
+## Table of contents
 
 * [Viewer](#viewer)
