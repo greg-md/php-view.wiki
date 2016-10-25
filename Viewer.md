@@ -63,7 +63,9 @@ render(string $name, array $params = [], boolean $returnAsString = false): \Greg
 
 `$name` - Template name, relative to registered paths;  
 `$params` - Template parameters. Will be available only in this template.  
-`$returnAsString` - If `true`, returned content will be a string, otherwise will return an instance of `\Greg\Support\Http\Response` object.
+`$returnAsString` - Flag to return content as string.
+
+Return `string` if `$returnAsString` is `true`, otherwise will return an instance of `\Greg\Support\Http\Response` object.
 
 _Example:_
 
