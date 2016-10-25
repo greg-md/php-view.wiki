@@ -81,7 +81,7 @@ $renderer = new \Greg\View\ViewRenderer($viewer, __DIR__ . '/home.php', [
 
 ## render
 
-Render template with existent params.
+Render template with existing params.
 
 ```php
 render($name, array $params = []): string
@@ -100,4 +100,4 @@ echo $renderer->render('header', [
 
 ## renderIfExists
 
-Render template with existent params if template exists. See [`render`](#render) method.
+Render template with existing params if template exists. See [`render`](#render) method.
