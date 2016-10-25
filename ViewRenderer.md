@@ -23,12 +23,12 @@ $content = (new ViewRendererLoader($renderer))->_l_o_a_d_();
 Below is a list of supported methods of the [ViewRenderer]():
 
 * [__construct](#__construct) - Constructor of the [ViewRenderer]();
-* [render](#render) - Render template with existent params;
-* [renderIfExists](#renderifexists) - Render template if exists, with existent params;
+* [render](#render) - Render template with existing params;
+* [renderIfExists](#renderifexists) - Render template with existing params if template exists;
 * [partial](#partial) - Render template;
 * [partialIfExists](#partialifexists) - Render template if exists;
 * [each](#each) - Render template for each element in array;
-* [eachIfExists](#eachifexists) - Render template if exists, for each element in array;
+* [eachIfExists](#eachifexists) - Render template for each element in array if template exists;
 * [extend](#extend) - Extend template;
 * [content](#content) - Display registered content;
 * [section](#section) - Start or register a new section;
@@ -97,3 +97,7 @@ echo $renderer->render('header', [
     'title' => 'I am a header!',
 ]);
 ```
+
+## renderIfExists
+
+Render template with existent params if template exists. See [`render`](#render) method.
