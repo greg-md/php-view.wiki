@@ -19,21 +19,25 @@ Below is a list of supported methods of the [ViewRenderer]():
 * [parent](#parent) - Display parent section;
 * [endSection](#parent) - Finish and register current section content;
 * [show](#show) - Finish and display current section content;
-* [yieldSection](#yieldsection) - Display section content;
+* [displaySection](#displaysection) - Display section content;
 * [push](#push) - Start or add content in a stack;
 * [endPush](#endpush) - Finish and add content in a stack;
 * [stack](#stack) - Display stack contents;
 * [format](#format) - Execute a directive registered in the [Viewer](/greg-md/php-view/wiki/Viewer);
-
-Other secundary methods which should be used accurately:
-
+* [setViewer](#setciewer) - Set [Viewer](/greg-md/php-view/wiki/Viewer);
+* [getViewer](#getviewer) - Get [Viewer](/greg-md/php-view/wiki/Viewer);
+* [setParams](#setparams) - Set registered params;
+* [getParams](#getparams) - Get registered params;
+* [setFile](#setfile) - Set registered file;
+* [getFile](#getfile) - Get registered file;
+* [setExtended](#setextended) - Set extended template;
 * [getExtended](#getextended) - Get extended template;
-* [setContent](#setcontent) - Set content;
-* [getContent](#getcontent) - Get content;
+* [setContent](#setcontent) - Set registered content;
+* [getContent](#getcontent) - Get registered content;
+* [setSections](#setsections) - Set registered sections;
+* [getSections](#getsections) - Get registered sections;
+* [hasSection](#hassection) - Check if section exists;
+* [setStacks](#setstacks) - Set registered stacks;
+* [getStacks](#getstacks) - Get registered stacks.
 * [hasStack](#hasstack) - Check if stack exists;
-* [setSections](#setsections) - Replace sections;
-* [getSections](#getsections) - Get sections;
-* [hasSection](#hassection) - Check if section stacks;
-* [setStacks](#setstacks) - Replace stacks;
-* [getStacks](#getstacks) - Get stacks.
 
