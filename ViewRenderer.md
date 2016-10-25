@@ -1,7 +1,7 @@
 
 # ViewRenderer Documentation
 
-[`\Greg\View\ViewRenderer`]() works directly with templates, via `$this` property.
+[`\Greg\View\ViewRenderer`]() works directly with templates in their loader module.
 
 _Example:_
 
