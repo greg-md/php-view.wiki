@@ -22,27 +22,27 @@ $response->send();
 
 Below is a list of supported methods of the Viewer:
 
-* **[__construct](#__construct)** - Constructor of the Viewer.
-* **[render](#render)** - Render a template and return an instance of `\Greg\Support\Http\Response` object.
-* **[renderIfExists](#renderifexists)** - Render a template if exists and return an instance of `\Greg\Support\Http\Response` object.
-* **[renderContent](#rendercontent)** - Render a template and return its content.
-* **[renderContentIfExists](#rendercontentifexists)** - Render a template if exists and return its content.
-* **[getRenderer](#getrenderer)** - Get an instance of `\Greg\View\ViewRenderer` by template name.
-* **[getRendererIfExists](#getrendererifexists)** - Get an instance of `\Greg\View\ViewRenderer` by template name if template exists.
-* **[assign](#assign)** - Assign parameters to all templates.
-* **[setPaths](#setpaths)** - Replace templates directories.
-* **[addPaths](#addpaths)** - Add new templates directories.
-* **[addPath](#addpath)** - Add new template directory.
-* **[getPaths](#getpaths)** - Get templates directories.
-* **[addExtension](#addextension)** - Add new extension.
-* **[getExtensions](#getextensions)** - Get all known extensions.
-* **[getCompiler](#getcompiler)** - Get compiler by extension.
-* **[getCompilers](#getcompilers)** - Get all registered compilers.
-* **[getCompilersExtensions](#getcompilersextensions)** - Get all extensions which has compilers.
-* **[getFile](#getfile)** - Get file path by template name.
-* **[clearCompiledFiles](#clearcompiledfiles)** - Clear all compiled files.
-* **[directive](#directive)** - Register a new directive.
-* **[format](#format)** - Execute a directive.
+* [__construct](#__construct) - Constructor of the [Viewer]().
+* [render](#render) - Render a template and return an [Response]().
+* [renderIfExists](#renderifexists) - Render a template if exists and return an [Response]().
+* [renderContent](#rendercontent) - Render a template and return its content.
+* [renderContentIfExists](#rendercontentifexists) - Render a template if exists and return its content.
+* [getRenderer](#getrenderer) - Get [ViewRenderer]() of the template.
+* [getRendererIfExists](#getrendererifexists) - Get [ViewRenderer]() of the template if exists.
+* [assign](#assign) - Assign parameters to all templates.
+* [setPaths](#setpaths) - Replace templates directories.
+* [addPaths](#addpaths) - Add new templates directories.
+* [addPath](#addpath) - Add new template directory.
+* [getPaths](#getpaths) - Get templates directories.
+* [addExtension](#addextension) - Add new extension.
+* [getExtensions](#getextensions) - Get all known extensions.
+* [getCompiler](#getcompiler) - Get compiler by extension.
+* [getCompilers](#getcompilers) - Get all registered compilers.
+* [getCompilersExtensions](#getcompilersextensions) - Get all extensions which has compilers.
+* [getFile](#getfile) - Get file path by template name.
+* [clearCompiledFiles](#clearcompiledfiles) - Clear all compiled files.
+* [directive](#directive) - Register a new directive.
+* [format](#format) - Execute a directive.
 
 ## __construct 
 
