@@ -35,8 +35,8 @@ Below is a list of supported methods of the [ViewRenderer]():
 * [push](#push) - Start or add content in a stack;
 * [endPush](#endpush) - Finish and add content in a stack;
 * [stack](#stack) - Display stack contents;
-* [format](#format) - Execute a directive registered in the [Viewer](/greg-md/php-view/wiki/Viewer).
-* [load](#load) - Load current template;
+* [format](#format) - Execute a directive registered in the [Viewer](/greg-md/php-view/wiki/Viewer);
+* [load](#load) - Load current template.
 
 Other secundary methods which should be used accurately:
 
@@ -48,5 +48,5 @@ Other secundary methods which should be used accurately:
 * [getSections](#getsections) - Get sections;
 * [hasSection](#hassection) - Check if section stacks;
 * [setStacks](#setstacks) - Replace stacks;
-* [getStacks](#getstacks) - Get stacks;
+* [getStacks](#getstacks) - Get stacks.
 
