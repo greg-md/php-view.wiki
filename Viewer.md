@@ -94,7 +94,7 @@ echo $renderer->load();
 
 ## getRendererIfExists
 
-Get an instance of `\Greg\View\ViewRenderer` by template name if template exists. See [`getRenderer`](#getRenderer) method.
+Get an instance of `\Greg\View\ViewRenderer` by template name if template exists. See [`getRenderer`](#getrenderer) method.
 
 ## assign
 
@@ -142,7 +142,7 @@ $viewer->setPaths([
 
 ## addPaths
 
-Add new templates directories. See [`setPaths`](#setPaths) method.
+Add new templates directories. See [`setPaths`](#setpaths) method.
 
 ```php
 addPaths(array $paths): $this
