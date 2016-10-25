@@ -23,12 +23,12 @@ $response->send();
 Below is a list of supported methods of the [Viewer]():
 
 * [__construct](#__construct) - Constructor of the [Viewer]();
-* [render](#render) - Render template and return an [Response]();
-* [renderIfExists](#renderifexists) - Render template if exists and return an [Response]();
+* [render](#render) - Render template and returns an [Response](#);
+* [renderIfExists](#renderifexists) - Render template if exists and returns an [Response](#);
 * [renderContent](#rendercontent) - Render template and return its content;
 * [renderContentIfExists](#rendercontentifexists) - Render template if exists and return its content;
-* [getRenderer](#getrenderer) - Get [ViewRenderer]() of the template;
-* [getRendererIfExists](#getrendererifexists) - Get [ViewRenderer]() of the template if exists;
+* [getRenderer](#getrenderer) - Get [ViewRenderer](#) of the template;
+* [getRendererIfExists](#getrendererifexists) - Get [ViewRenderer](#) of the template if exists;
 * [assign](#assign) - Assign parameters to all templates;
 * [setPaths](#setpaths) - Replace templates directories;
 * [addPaths](#addpaths) - Add new templates directories;
@@ -65,7 +65,7 @@ $viewer = new \Greg\View\Viewer('./views', [
 
 ## render
 
-Render template and return an [Response]().
+Render template and returns an [Response](#).
 
 ```php
 render(string $name, array $params = []): \Greg\Support\Http\Response
@@ -74,7 +74,7 @@ render(string $name, array $params = []): \Greg\Support\Http\Response
 `$name` - Template name, relative to registered paths;  
 `$params` - Template parameters. Will be available only in this template.
 
-Return an instance of `\Greg\Support\Http\Response` object.
+Returns an instance of [`\Greg\Support\Http\Response`](#) object.
 
 _Example:_
 
@@ -88,7 +88,7 @@ $response->send();
 
 ## renderIfExists
 
-Render template if exists and return an [Response](). See [`render`](#render) method.
+Render template if exists and returns an [Response](#). See [`render`](#render) method.
 
 ## renderContent
 
@@ -115,7 +115,7 @@ Render template if exists and return its content. See [`renderContent`](#renderc
 
 ## getRenderer
 
-Get [ViewRenderer]() of the template.
+Get [ViewRenderer](#) of the template.
 
 ```php
 getRenderer(string $name, array $params = []): \Greg\View\ViewRenderer
@@ -124,7 +124,7 @@ getRenderer(string $name, array $params = []): \Greg\View\ViewRenderer
 `$name` - Template name, relative to registered paths;  
 `$params` - Template parameters. Will be available only in this template.
 
-Return an instance of `\Greg\View\ViewRenderer` object.
+Returns an instance of [`\Greg\View\ViewRenderer`](#) object.
 
 _Example:_
 
@@ -138,7 +138,7 @@ echo $renderer->load();
 
 ## getRendererIfExists
 
-Get [ViewRenderer]() of the template if exists. See [`getRenderer`](#getrenderer) method.
+Get [ViewRenderer](#) of the template if exists. See [`getRenderer`](#getrenderer) method.
 
 ## assign
 
@@ -221,7 +221,7 @@ addExtension(string $extension, \Greg\View\CompilerInterface|callable $compiler 
 ```
 
 `$extension` - Template extension.  
-`$compiler` - Template compiler. Could be an instance of `\Greg\View\CompilerInterface` or a callable function that returns that instance.
+`$compiler` - Template compiler. Could be an instance of [`\Greg\View\CompilerInterface`](#) or a `callable` function that returns that instance.
 
 _Example:_
 
@@ -251,7 +251,7 @@ getCompiler(string $extension): \Greg\View\CompilerInterface
 
 `$extension` - Template extension.
 
-Return an interface of `\Greg\View\CompilerInterface`.
+Returns an interface of [`\Greg\View\CompilerInterface`](#).
 
 _Example:_
 
@@ -268,6 +268,8 @@ Get all registered compilers.
 ```php
 getCompilers(): \Greg\View\CompilerInterface[]
 ```
+
+Returns an array of `\Greg\View\CompilerInterface` interfaces.
 
 ## getCompilersExtensions
 
