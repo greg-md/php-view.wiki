@@ -42,7 +42,7 @@ Below is a list of supported methods of the [Viewer]():
 * [clearCompiledFiles](#clearcompiledfiles) - Clear all compiled files;
 * [directive](#directive) - Register a new directive;
 * [hasDirective](#hasdirective) - Check if directive exists;
-* [format](#format) - Execute a directive;
+* [format](#format) - Execute a directive.
 
 ## __construct 
 
