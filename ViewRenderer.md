@@ -114,32 +114,24 @@ partial(string $name, array $params = []): string
 
 Render template if exists. See [`partial`](#partial) method.
 
-```php
-
-```
-
 ## each
 
 Render template for each element in array.
 
 ```php
-
+each(string $name, array $values, string $valueName = null, string $emptyName = null, array $params = []): string
 ```
 
 ## eachIfExists
 
-Render template for each element in array if template exists.
-
-```php
-
-```
+Render template for each element in array if template exists. See [`each`](#each) method.
 
 ## extend
 
 Extend template.
 
 ```php
-
+extend(string $name): $this
 ```
 
 ## content
@@ -147,7 +139,7 @@ Extend template.
 Display registered content.
 
 ```php
-
+content(): string
 ```
 
 ## section
@@ -155,7 +147,7 @@ Display registered content.
 Start or register a new section.
 
 ```php
-
+section(string $name, string $content = null): $this
 ```
 
 ## parent
@@ -163,7 +155,7 @@ Start or register a new section.
 Display parent section.
 
 ```php
-
+parent(): $this
 ```
 
 ## endSection
@@ -171,7 +163,7 @@ Display parent section.
 Finish and register current section content.
 
 ```php
-
+endSection(): $this
 ```
 
 ## show
@@ -179,7 +171,7 @@ Finish and register current section content.
 Finish and display current section content.
 
 ```php
-
+show(): $this
 ```
 
 ## displaySection
@@ -187,7 +179,7 @@ Finish and display current section content.
 Display section content.
 
 ```php
-
+displaySection(string $name, string $else = null): $this
 ```
 
 ## push
@@ -195,7 +187,7 @@ Display section content.
 Start or add content in a stack.
 
 ```php
-
+push(string $name, string $content = null): $this
 ```
 
 ## endPush
@@ -203,7 +195,7 @@ Start or add content in a stack.
 Finish and add content in a stack.
 
 ```php
-
+endPush(): $this
 ```
 
 ## stack
@@ -211,7 +203,7 @@ Finish and add content in a stack.
 Display stack contents.
 
 ```php
-
+stack(string $name, string $else = null): $this
 ```
 
 ## format
@@ -219,7 +211,7 @@ Display stack contents.
 Execute a directive registered in the [Viewer](/greg-md/php-view/wiki/Viewer).
 
 ```php
-
+format(string $name, mixed ...$args): mixed
 ```
 
 ## setViewer
@@ -227,7 +219,7 @@ Execute a directive registered in the [Viewer](/greg-md/php-view/wiki/Viewer).
 Set [Viewer](/greg-md/php-view/wiki/Viewer).
 
 ```php
-
+setViewer(\Greg\View\Viewer $viewer): $this
 ```
 
 ## getViewer
@@ -235,7 +227,7 @@ Set [Viewer](/greg-md/php-view/wiki/Viewer).
 Get [Viewer](/greg-md/php-view/wiki/Viewer).
 
 ```php
-
+getViewer(): \Greg\View\Viewer
 ```
 
 ## setParams
@@ -243,7 +235,7 @@ Get [Viewer](/greg-md/php-view/wiki/Viewer).
 Set registered params.
 
 ```php
-
+setParams(array $params): $this
 ```
 
 ## getParams
@@ -251,7 +243,7 @@ Set registered params.
 Get registered params.
 
 ```php
-
+getParams(): array
 ```
 
 ## setFile
@@ -259,7 +251,7 @@ Get registered params.
 Set registered file.
 
 ```php
-
+setFile(string $file): $this
 ```
 
 ## getFile
@@ -267,7 +259,7 @@ Set registered file.
 Get registered file.
 
 ```php
-
+getFile(): string
 ```
 
 ## setExtended
@@ -275,7 +267,7 @@ Get registered file.
 Set extended template.
 
 ```php
-
+setExtended(string $name): $this
 ```
 
 ## getExtended
@@ -283,7 +275,7 @@ Set extended template.
 Get extended template.
 
 ```php
-
+getExtended(): string
 ```
 
 ## setContent
@@ -291,7 +283,7 @@ Get extended template.
 Set registered content.
 
 ```php
-
+setContent(string $content): $this
 ```
 
 ## getContent
@@ -299,7 +291,7 @@ Set registered content.
 Get registered content.
 
 ```php
-
+getContent(): string
 ```
 
 ## setSections
@@ -307,7 +299,7 @@ Get registered content.
 Set registered sections.
 
 ```php
-
+setSections(array $sections): $this
 ```
 
 ## getSections
@@ -315,7 +307,7 @@ Set registered sections.
 Get registered sections.
 
 ```php
-
+getSections(): array
 ```
 
 ## hasSection
@@ -323,7 +315,7 @@ Get registered sections.
 Check if section exists.
 
 ```php
-
+hasSection(string $name): boolean
 ```
 
 ## setStacks
@@ -331,7 +323,7 @@ Check if section exists.
 Set registered stacks.
 
 ```php
-
+setStacks(array $stacks): $this
 ```
 
 ## getStacks
@@ -339,7 +331,7 @@ Set registered stacks.
 Get registered stacks.
 
 ```php
-
+getStacks(): array
 ```
 
 ## hasStack
@@ -347,5 +339,5 @@ Get registered stacks.
 Check if stack exists.
 
 ```php
-
+hasStack(string $name): boolean
 ```
