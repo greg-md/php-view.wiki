@@ -35,4 +35,4 @@ Below is a list of supported methods of the [ViewRenderer]():
 * [push](#push) - Start or add content in a stack;
 * [endPush](#endpush) - Finish and add content in a stack;
 * [stack](#stack) - Display stack contents;
-* [format](#format) - Execute a directive from the [Viewer](/greg-md/php-view/wiki/Viewer).
+* [format](#format) - Execute a directive registered in the [Viewer](/greg-md/php-view/wiki/Viewer).
