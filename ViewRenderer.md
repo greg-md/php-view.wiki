@@ -143,6 +143,8 @@ Extend template.
 extend(string $name): $this
 ```
 
+`$name` - Template name, relative to registered paths;
+
 ## content
 
 Display registered content.
@@ -158,6 +160,9 @@ Start or register a new section.
 ```php
 section(string $name, string $content = null): $this
 ```
+
+`$name` - Section name;  
+`$content` - Section content.
 
 ## parent
 
@@ -191,6 +196,9 @@ Display section content.
 displaySection(string $name, string $else = null): $this
 ```
 
+`$name` - Section name;  
+`$else` - If the section doesn't exists, you see this content.
+
 ## push
 
 Start or add content in a stack.
@@ -198,6 +206,9 @@ Start or add content in a stack.
 ```php
 push(string $name, string $content = null): $this
 ```
+
+`$name` - Stack name;  
+`$content` - Stack content.
 
 ## endPush
 
@@ -215,6 +226,9 @@ Display stack contents.
 stack(string $name, string $else = null): $this
 ```
 
+`$name` - Stack name;  
+`$else` - If the stack doesn't exists, you see this content.
+
 ## format
 
 Execute a directive registered in the [Viewer](/greg-md/php-view/wiki/Viewer).
@@ -222,6 +236,9 @@ Execute a directive registered in the [Viewer](/greg-md/php-view/wiki/Viewer).
 ```php
 format(string $name, mixed ...$args): mixed
 ```
+
+`$name` - Directive name;  
+`...$args` - Directive arguments.
 
 ## setViewer
 
@@ -231,6 +248,8 @@ Set [Viewer](/greg-md/php-view/wiki/Viewer).
 setViewer(\Greg\View\Viewer $viewer): $this
 ```
 
+`$viewer` - [`\Greg\View\Viewer`](/greg-md/php-view/wiki/Viewer).
+
 ## getViewer
 
 Get [Viewer](/greg-md/php-view/wiki/Viewer).
@@ -239,6 +258,8 @@ Get [Viewer](/greg-md/php-view/wiki/Viewer).
 getViewer(): \Greg\View\Viewer
 ```
 
+Returns [`\Greg\View\Viewer`](/greg-md/php-view/wiki/Viewer).
+
 ## setParams
 
 Set registered parameters.
@@ -246,6 +267,8 @@ Set registered parameters.
 ```php
 setParams(array $params): $this
 ```
+
+`$params` - Parameters.
 
 ## getParams
 
@@ -263,6 +286,8 @@ Set registered file.
 setFile(string $file): $this
 ```
 
+`$file` - File full path.
+
 ## getFile
 
 Get registered file.
@@ -278,6 +303,8 @@ Set extended template.
 ```php
 setExtended(string $name): $this
 ```
+
+`$name` - Extended template name.
 
 ## getExtended
 
@@ -295,6 +322,8 @@ Set registered content.
 setContent(string $content): $this
 ```
 
+`$content` - Registered content.
+
 ## getContent
 
 Get registered content.
@@ -310,6 +339,8 @@ Set registered sections.
 ```php
 setSections(array $sections): $this
 ```
+
+`$sections` - Registered sections.
 
 ## getSections
 
@@ -327,6 +358,8 @@ Check if section exists.
 hasSection(string $name): boolean
 ```
 
+`$name` - Section name.
+
 ## setStacks
 
 Set registered stacks.
@@ -334,6 +367,8 @@ Set registered stacks.
 ```php
 setStacks(array $stacks): $this
 ```
+
+`$stacks` - Registered stacks.
 
 ## getStacks
 
@@ -350,3 +385,5 @@ Check if stack exists.
 ```php
 hasStack(string $name): boolean
 ```
+
+`$name` - Stack name.
