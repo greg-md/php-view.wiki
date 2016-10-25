@@ -115,6 +115,16 @@ echo $viewer->renderContent('home', [
 
 Render template if exists and return its content. See [`renderContent`](#rendercontent) method.
 
+## getCompiledFile
+
+Get compiled file by template name.
+
+```php
+getCompiledFile(string $name): string
+```
+
+`$name` - Template name.
+
 ## assign
 
 Assign parameters to all templates.
@@ -261,16 +271,6 @@ Get all extensions which has compilers.
 ```php
 getCompilersExtensions(): string[]
 ```
-
-## getCompiledFile
-
-Get compiled file by template name.
-
-```php
-getCompiledFile(string $name): string
-```
-
-`$name` - Template name.
 
 ## clearCompiledFiles
 
