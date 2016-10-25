@@ -101,3 +101,65 @@ echo $renderer->render('header', [
 ## renderIfExists
 
 Render template with existing params if template exists. See [`render`](#render) method.
+
+## partial
+
+## partialIfExists
+
+## each
+
+## eachIfExists
+
+## extend
+
+## content
+
+## section
+
+## parent
+
+## endSection
+
+## show
+
+## displaySection
+
+## push
+
+## endPush
+
+## stack
+
+## format
+
+## setViewer
+
+## getViewer
+
+## setParams
+
+## getParams
+
+## setFile
+
+## getFile
+
+## setExtended
+
+## getExtended
+
+## setContent
+
+## getContent
+
+## setSections
+
+## getSections
+
+## hasSection
+
+## setStacks
+
+## getStacks
+
+## hasStack
