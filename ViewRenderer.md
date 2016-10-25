@@ -11,7 +11,7 @@ $renderer = new \Greg\View\ViewRenderer($viewer, __DIR__ . '/home.php', [
     'author' => 'Greg',
 ]);
 
-echo $renderer->load();
+echo $renderer->render('home');
 ```
 
 # Methods:
@@ -36,7 +36,6 @@ Below is a list of supported methods of the [ViewRenderer]():
 * [endPush](#endpush) - Finish and add content in a stack;
 * [stack](#stack) - Display stack contents;
 * [format](#format) - Execute a directive registered in the [Viewer](/greg-md/php-view/wiki/Viewer);
-* [load](#load) - Load current template.
 
 Other secundary methods which should be used accurately:
 
