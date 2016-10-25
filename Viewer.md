@@ -4,7 +4,7 @@
 
 Implements [`\ArrayAccess`](http://php.net/manual/en/class.arrayaccess.php).
 
-Using [`\Greg\Support\Accessor\ArrayAccessTrait`](#).
+Using traits [`\Greg\Support\Accessor\ArrayAccessTrait`](#).
 
 **Example:**
 
