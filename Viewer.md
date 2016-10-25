@@ -23,10 +23,10 @@ $response->send();
 Below is a list of supported methods of the Viewer:
 
 * **[__construct](#__construct)** - Constructor of the Viewer.
-* **[render](#render)** - Render a template by name and return an instance of `\Greg\Support\Http\Response` object.
-* **[renderIfExists](#renderifexists)** - Render a template by name if template exists and return an instance of `\Greg\Support\Http\Response` object.
-* **[renderContent](#rendercontent)** - Render a template by name and return its content.
-* **[renderContentIfExists](#rendercontentifexists)** - Render a template by name if template exists and return its content.
+* **[render](#render)** - Render a template and return an instance of `\Greg\Support\Http\Response` object.
+* **[renderIfExists](#renderifexists)** - Render a template if exists and return an instance of `\Greg\Support\Http\Response` object.
+* **[renderContent](#rendercontent)** - Render a template and return its content.
+* **[renderContentIfExists](#rendercontentifexists)** - Render a template if exists and return its content.
 * **[getRenderer](#getrenderer)** - Get an instance of `\Greg\View\ViewRenderer` by template name.
 * **[getRendererIfExists](#getrendererifexists)** - Get an instance of `\Greg\View\ViewRenderer` by template name if template exists.
 * **[assign](#assign)** - Assign parameters to all templates.
@@ -65,7 +65,7 @@ $viewer = new \Greg\View\Viewer('./views', [
 
 ## render
 
-Render a template by name.
+Render a template and return an instance of `\Greg\Support\Http\Response` object.
 
 ```php
 render(string $name, array $params = []): \Greg\Support\Http\Response
@@ -88,11 +88,11 @@ $response->send();
 
 ## renderIfExists
 
-Render a template by name if template exists. See [`render`](#render) method.
+Render a template if exists and return an instance of `\Greg\Support\Http\Response` object. See [`render`](#render) method.
 
 ## renderContent
 
-Render a template by name.
+Render a template and return its content.
 
 ```php
 renderContent(string $name, array $params = []): string
@@ -111,7 +111,7 @@ echo $viewer->renderContent('home', [
 
 ## renderContentIfExists
 
-Render a template by name if template exists. See [`renderContent`](#rendercontent) method.
+Render a template if exists and return its content. See [`renderContent`](#rendercontent) method.
 
 ## getRenderer
 
