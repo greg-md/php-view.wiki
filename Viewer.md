@@ -102,7 +102,7 @@ getRenderer(string $name, array $params = []): \Greg\View\ViewRenderer
 
 Return an instance of `\Greg\View\ViewRenderer`.
 
-**Example:**
+_Example:_
 
 ```php
 $renderer = $viewer->getRenderer('home', [
@@ -127,7 +127,7 @@ assign(string|array $key, string $value = null): $this
 `$key` - Parameter key or an array of parameters;  
 `$value` - Parameter value if `$key` is not an array.  
 
-**Example:**
+_Example:_
 
 ```php
 $viewer->assign('author', 'Greg');
@@ -148,7 +148,7 @@ setPaths(array $paths): $this
 
 `$paths` - Templates directories.  
 
-**Example:**
+_Example:_
 
 ```php
 $viewer->setPaths([
@@ -174,7 +174,7 @@ addPath(string $path): $this
 
 `$path` - Template directory.  
 
-**Example:**
+_Example:_
 
 ```php
 $viewer->addPath('./views');
@@ -199,7 +199,7 @@ addExtension(string $extension, \Greg\View\CompilerInterface|callable $compiler 
 `$extension` - Template extension.  
 `$compiler` - Template compiler. Could be an instance of `\Greg\View\CompilerInterface` or a callable function that returns that instance.
 
-**Example:**
+_Example:_
 
 ```php
 $viewer->addExtension('.template');
@@ -227,7 +227,7 @@ getCompiler(string $extension): \Greg\View\CompilerInterface
 
 `$extension` - Template extension.
 
-**Example:**
+_Example:_
 
 ```php
 $compiler = $viewer->getCompiler('.blade.php');
@@ -280,7 +280,7 @@ directive(string $name, callable $callable): $this
 `$name` - Directive name;  
 `$callable` - Directive executive function.
 
-**Example:**
+_Example:_
 
 ```php
 $viewer->directive('alert', function($message) {
@@ -299,7 +299,7 @@ format(string $name, mixed ...$args): mixed
 `$name` - Directive name;  
 `...$args` - Directive arguments.
 
-**Example:**
+_Example:_
 
 ```php
 $viewer->format('alert', 'I am an alert message!');
