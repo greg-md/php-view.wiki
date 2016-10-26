@@ -39,3 +39,6 @@ Load [ViewRenderer](#) and returns its content.
 ```php
 _l_o_a_d_(): string
 ```
+
+> **Why it's name is so ugly?**  
+> It's simple. To avoid collision and avoid using it as a directive in templates.
