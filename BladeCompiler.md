@@ -83,7 +83,7 @@ getCompilationPath(): string
 Add template directive.
 
 ```php
-addDirective($name, callable $compiler)
+addDirective(string $name, callable $compiler)
 ```
 
 `$name` - Directive name;  
