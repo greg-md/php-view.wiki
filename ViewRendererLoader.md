@@ -20,7 +20,7 @@ $content = (new ViewRendererLoader($renderer))->_l_o_a_d_();
 Below is a list of supported methods of the [ViewRendererLoader]():
 
 * [__construct](#__construct) - Constructor of the [ViewRendererLoader]();
-* [_l_o_a_d_](#_l_o_a_d_) - Load [ViewRenderer](#) and returns its content;
+* [\_l_o_a_d\_](#_l_o_a_d_) - Load [ViewRenderer](#) and returns its content;
 
 ## __construct
 
@@ -32,7 +32,7 @@ __construct(ViewRenderer $renderer);
 
 `$renderer` - [ViewRenderer](#);
 
-## _l_o_a_d_
+## \_l_o_a_d\_
 
 Load [ViewRenderer](#) and returns its content.
 
