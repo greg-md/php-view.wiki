@@ -30,7 +30,7 @@ This is the constructor of the [ViewRendererLoader]();
 __construct(ViewRenderer $renderer);
 ```
 
-`$renderer` - [ViewRenderer](#);
+`$renderer` - An instance of [ViewRenderer](#) object;
 
 ## \_l_o_a_d\_
 
