@@ -1,0 +1,2 @@
+
+# Blade Template Documentation
