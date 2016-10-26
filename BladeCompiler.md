@@ -1,7 +1,7 @@
 
 # Blade Compiler Documentation
 
-[`\Greg\View\BaldeCompiler`]() is an independent template compiler manager.
+[`\Greg\View\BaldeCompiler`]() is an independent template compiler.
 
 Implements: [`\Greg\View\CompilerInterface`](#).
 
