@@ -19,7 +19,7 @@ Below is a list of supported methods of the [BaldeCompiler]():
 
 * [__construct](#__construct) - Constructor of the [BaldeCompiler]();
 * [getCompiledFile](#getcompiledfile) - Get compiled file;
-* [clearCompiledFiles](#clearcompiledfiles) - Clear all compiled files from compilation path;
+* [removeCompiledFiles](#removecompiledfiles) - Remove all compiled files from compilation path;
 * [setCompilationPath](#setcompilationpath) - Set compilation path;
 * [getCompilationPath](#getcompilationpath) - Get compilation path;
 * [addDirective](#adddirective) - Add template directive;
@@ -52,12 +52,12 @@ getCompiledFile(string $file): string
 
 `$file` - Template file;
 
-## clearCompiledFiles
+## removeCompiledFiles
 
-Clear compiled files.
+Remove all compiled files from compilation path.
 
 ```php
-clearCompiledFiles(): $this
+removeCompiledFiles(): $this
 ```
 
 ## setCompilationPath
