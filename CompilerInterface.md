@@ -25,7 +25,7 @@ class FooCompiler implements \Greg\View\CompilerInterface
 Below is a list of required methods of the [CompilerInterface]():
 
 * [getCompiledFile](#getcompiledfile) - Get compiled file;
-* [clearCompiledFiles](#clearcompiledfiles) - Clear all compiled files from compilation path.
+* [clearCompiledFiles](#clearcompiledfiles) - Remove all compiled files from compilation path.
 
 ## getCompiledFile
 
@@ -39,7 +39,7 @@ getCompiledFile(string $file): string
 
 ## clearCompiledFiles
 
-Clear all compiled files from compilation path.
+Remove all compiled files from compilation path.
 
 ```php
 clearCompiledFiles(): $this
