@@ -39,7 +39,7 @@ Below is a list of supported methods of the [Viewer]():
 * [getCompiler](#getcompiler) - Get compiler by extension;
 * [getCompilers](#getcompilers) - Get all registered compilers;
 * [getCompilersExtensions](#getcompilersextensions) - Get all extensions which has compilers;
-* [clearCompiledFiles](#clearcompiledfiles) - Clear all compiled files;
+* [removeCompiledFiles](#removecompiledfiles) - Remove all compiled files from compilers compilation path;
 * [directive](#directive) - Register a new directive;
 * [hasDirective](#hasdirective) - Check if directive exists;
 * [format](#format) - Execute a directive.
@@ -270,12 +270,12 @@ Get all extensions which has compilers.
 getCompilersExtensions(): string[]
 ```
 
-## clearCompiledFiles
+## removeCompiledFiles
 
-Clear all compiled files.
+Remove all compiled files from compilers compilation path.
 
 ```php
-clearCompiledFiles(): $this
+removeCompiledFiles(): $this
 ```
 
 ## directive
