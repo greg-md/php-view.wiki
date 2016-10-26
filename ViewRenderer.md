@@ -1,5 +1,5 @@
 
-# ViewRenderer Documentation
+# View Renderer Documentation
 
 [`\Greg\View\ViewRenderer`]() works directly with templates in their loader module.
 
