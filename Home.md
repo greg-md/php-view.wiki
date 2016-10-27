@@ -9,4 +9,4 @@ This is official documentation of [greg-md/php-view](/greg-md/php-view).
 * [ViewRendererLoader](ViewRendererLoader) - A special class for [ViewRenderer](ViewRenderer) which will give access only to its public properties and methods;
 * [CompilerInterface](CompilerInterface) - An interface of a compiler;
 * [BladeCompiler](BladeCompiler) -  An independent template compiler;
-* [Blade Template](BladeTemplate) -  Blade template engine.
+* [Blade Template](Blade-Template) -  Blade template engine.
