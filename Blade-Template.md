@@ -149,3 +149,22 @@ _Example:_
     <p>I'm looping forever.</p>
 @endwhile
 ```
+
+## Switch statement
+
+_Example:_
+
+```blade
+@switch ($color)
+    @case('red')
+        The color is red.
+        
+        @break
+    @case('green')
+        The color is green.
+
+        @break
+    @default
+        The color is blue.
+@endswitch
+```
