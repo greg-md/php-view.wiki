@@ -105,7 +105,7 @@ Render template with existing parameters if template exists. See [`render`](#ren
 
 ## partial
 
-Render template.
+Render template with new parameters.
 
 ```php
 partial(string $name, array $params = []): string
