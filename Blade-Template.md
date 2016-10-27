@@ -168,3 +168,31 @@ _Example:_
         The color is blue.
 @endswitch
 ```
+
+## Verbatim statement
+
+If you don't want to compile some content, you can use `@verbatim` statement.
+
+_Example:_
+
+```blade
+@verbatim
+    <div class="container">
+        Hello, {{ name }}.
+    </div>
+@endverbatim
+```
+
+## Stop
+
+Stop executing the template.
+
+_Example:_
+
+```blade
+I will be visible.
+
+@stop
+
+I won't be visible.
+```
