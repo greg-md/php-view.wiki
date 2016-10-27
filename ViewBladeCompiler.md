@@ -53,3 +53,11 @@ directive(string $name, callable $callable): $this
 
 `$name` - Directive name;
 `$callable` - Directive callable function.
+
+_Example:_
+
+```php
+$compiler->directive('alert', function($message) {
+    return '<script>alert("' . addslashes($message) . '")</script>';
+});
+```
