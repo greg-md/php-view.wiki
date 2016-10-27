@@ -51,7 +51,7 @@ Register a new Viewer directive.
 directive(string $name, callable $callable): $this
 ```
 
-`$name` - Directive name;
+`$name` - Directive name;  
 `$callable` - Directive callable function.
 
 _Example:_
