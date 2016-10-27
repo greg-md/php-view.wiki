@@ -52,7 +52,7 @@ directive(string $name, callable $callable): $this
 ```
 
 `$name` - Directive name;  
-`$callable` - Directive callable function.
+`$callable` - Directive executive function.
 
 _Example:_
 
