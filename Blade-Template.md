@@ -194,5 +194,5 @@ I will be visible.
 
 @stop
 
-I won't be visible.
+I will not be visible.
 ```
