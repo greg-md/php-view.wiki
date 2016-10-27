@@ -95,12 +95,57 @@ _Example:_
 @endfor
 ```
 
-## For Statement
+## Foreach statement
 
 _Example:_
 
 ```blade
-@for ($i = 0; $i < 10; $i++)
-    The current value is {{ $i }}
-@endfor
+@foreach ($users as $user)
+    @continue($user->type == 1)
+
+    <p>This is user {{ $user->id }}</p>
+
+    @break($user->number == 5)
+@forelse
+    <p>No users</p>
+@endforeach
+```
+
+You can also set a loop variable in foreach. This variable provides access to some useful bits of information such as the current loop index and whether this is the first or last iteration through the loop.
+
+_Example:_
+
+```blade
+@foreach ($users as $user, $loop)
+    @if ($loop->first)
+        This is the first iteration.
+    @endif
+
+    @if ($loop->last)
+        This is the last iteration.
+    @endif
+
+    <p>This is user {{ $user->id }}</p>
+@endforeach
+```
+
+The loop variable contains a variety of useful properties:
+
+* `$loop->index` - The index of the current loop iteration (starts at 0);
+* `$loop->iteration` - The current loop iteration (starts at 1);
+* `$loop->remaining` - The iteration remaining in the loop;
+* `$loop->count` - The total number of items in the array being iterated;
+* `$loop->first` - Whether this is the first iteration through the loop;
+* `$loop->last` - Whether this is the last iteration through the loop;
+* `$loop->depth` - The nesting level of the current loop;
+* `$loop->parent` - When in a nested loop, the parent's loop variable.
+
+## While statement
+
+_Example:_
+
+```blade
+@while (true)
+    <p>I'm looping forever.</p>
+@endwhile
 ```
